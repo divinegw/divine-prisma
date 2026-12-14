@@ -1,0 +1,11202 @@
+{
+ "seta/gw2-seta-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "fala/gw2-fala-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "mira/gw2-mira-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-dourado-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-dourado-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-dourado-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-dourado-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-dourado-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-prata-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-prata-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-prata-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-prata-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-prata-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-ciano-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-ciano-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-ciano-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-ciano-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-ciano-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-verde-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-verde-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-verde-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-verde-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-verde-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-rosa-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-rosa-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-rosa-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-rosa-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-rosa-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-roxo-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-roxo-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-roxo-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-roxo-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-roxo-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-dourado-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-dourado-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-dourado-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-dourado-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-dourado-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-vermelho-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-prata-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-prata-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-prata-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-prata-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-prata-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-ciano-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-ciano-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-ciano-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-ciano-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-ciano-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-verde-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-verde-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-verde-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-verde-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-verde-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-rosa-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-rosa-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-rosa-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-rosa-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-rosa-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-roxo-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-roxo-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-roxo-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-roxo-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-roxo-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "seta/gw2-seta-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   10,
+   7
+  ]
+ },
+ "seta/gw2-seta-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   7,
+   5
+  ]
+ },
+ "seta/gw2-seta-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "seta/gw2-seta-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "seta/gw2-seta-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "seta/gw2-seta-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   20,
+   16
+  ]
+ },
+ "seta/gw2-seta-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "seta/gw2-seta-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   8
+  ]
+ },
+ "seta/gw2-seta-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   6
+  ]
+ },
+ "seta/gw2-seta-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   4
+  ]
+ },
+ "fala/gw2-fala-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "fala/gw2-fala-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "fala/gw2-fala-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "fala/gw2-fala-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "fala/gw2-fala-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "fala/gw2-fala-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "fala/gw2-fala-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "fala/gw2-fala-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "fala/gw2-fala-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "fala/gw2-fala-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "engrenagem/gw2-engrenagem-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "lupa/gw2-lupa-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "lupa/gw2-lupa-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "lupa/gw2-lupa-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "lupa/gw2-lupa-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "lupa/gw2-lupa-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "lupa/gw2-lupa-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "lupa/gw2-lupa-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "lupa/gw2-lupa-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "lupa/gw2-lupa-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "martelo/gw2-martelo-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "martelo/gw2-martelo-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "martelo/gw2-martelo-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "martelo/gw2-martelo-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "martelo/gw2-martelo-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "martelo/gw2-martelo-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "martelo/gw2-martelo-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "martelo/gw2-martelo-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "martelo/gw2-martelo-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "girar/gw2-girar-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "girar/gw2-girar-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "girar/gw2-girar-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "girar/gw2-girar-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "girar/gw2-girar-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "girar/gw2-girar-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "girar/gw2-girar-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "girar/gw2-girar-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "girar/gw2-girar-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "alvo/gw2-alvo-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "alvo/gw2-alvo-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "alvo/gw2-alvo-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "alvo/gw2-alvo-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "alvo/gw2-alvo-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "alvo/gw2-alvo-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "alvo/gw2-alvo-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "alvo/gw2-alvo-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "alvo/gw2-alvo-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "mira/gw2-mira-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mira/gw2-mira-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mira/gw2-mira-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mira/gw2-mira-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mira/gw2-mira-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mira/gw2-mira-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "alvo-area/gw2-alvo-area-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   58,
+   38
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   43,
+   29
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   29,
+   19
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   14
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   14,
+   10
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   60,
+   46
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   45,
+   35
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   30,
+   23
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   22,
+   17
+  ]
+ },
+ "mao-aberta/gw2-mao-aberta-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   15,
+   12
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "mao-fechada/gw2-mao-fechada-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   43,
+   20
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   15
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   10
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   8
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   5
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   50,
+   34
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   37,
+   25
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   25,
+   17
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   19,
+   13
+  ]
+ },
+ "mao-apontar/gw2-mao-apontar-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   12,
+   8
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   35,
+   25
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   26,
+   19
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   17,
+   13
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   13,
+   9
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   9,
+   6
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   44,
+   37
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   33,
+   28
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   22,
+   18
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   16,
+   14
+  ]
+ },
+ "mao-ajuste/gw2-mao-ajuste-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   11,
+   9
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-h/gw2-redim-h-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-v/gw2-redim-v-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag1/gw2-redim-diag1-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   64,
+   64
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   48,
+   48
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   32,
+   32
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   24,
+   24
+  ]
+ },
+ "redim-diag2/gw2-redim-diag2-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   16,
+   16
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-perto/gw2-craft-perto-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   8,
+   6
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   6,
+   5
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   4,
+   3
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   3,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   21,
+   20
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   16,
+   15
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   10,
+   10
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   8,
+   7
+  ]
+ },
+ "craft-longe/gw2-craft-longe-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-perola-128.png": {
+  "size": 128,
+  "hotspot": [
+   5,
+   5
+  ]
+ },
+ "reviver/gw2-reviver-perola-96.png": {
+  "size": 96,
+  "hotspot": [
+   4,
+   4
+  ]
+ },
+ "reviver/gw2-reviver-perola-64.png": {
+  "size": 64,
+  "hotspot": [
+   3,
+   3
+  ]
+ },
+ "reviver/gw2-reviver-perola-48.png": {
+  "size": 48,
+  "hotspot": [
+   2,
+   2
+  ]
+ },
+ "reviver/gw2-reviver-perola-32.png": {
+  "size": 32,
+  "hotspot": [
+   1,
+   1
+  ]
+ },
+ "reviver/gw2-reviver-perola-brilho-128.png": {
+  "size": 128,
+  "hotspot": [
+   19,
+   19
+  ]
+ },
+ "reviver/gw2-reviver-perola-brilho-96.png": {
+  "size": 96,
+  "hotspot": [
+   14,
+   14
+  ]
+ },
+ "reviver/gw2-reviver-perola-brilho-64.png": {
+  "size": 64,
+  "hotspot": [
+   9,
+   9
+  ]
+ },
+ "reviver/gw2-reviver-perola-brilho-48.png": {
+  "size": 48,
+  "hotspot": [
+   7,
+   7
+  ]
+ },
+ "reviver/gw2-reviver-perola-brilho-32.png": {
+  "size": 32,
+  "hotspot": [
+   5,
+   5
+  ]
+ }
+}

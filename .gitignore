@@ -1,13 +1,11 @@
-dist/
-pack/
-arquivo/
-referencia/
-__pycache__/
-*.pyc
-# Configurações locais e arquivos de trabalho
-scripts/gw2_cursors_apply.py
-.venv/
-*.tmp
-*.backup-*
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/cursores/
+!/imagens/
+!/instalador/
 Thumbs.db
 .DS_Store
+*.tmp
+*.backup-*
