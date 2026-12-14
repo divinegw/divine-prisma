@@ -11,11 +11,11 @@ def check_kit(kit, slug, title):
     root = "divine-prisma-kit/_arquivos/"
     folder = f"{root}divine-prisma-{slug}/"
     manifest = json.loads(kit.read(folder+"hotspots.json"))
-    assert len(manifest) == 1400
+    assert len(manifest) == 1600
     for key in manifest:
         assert folder+key in kit.NameToInfo
     manual = [key for key in kit.namelist() if key.startswith(root+"manual (sem script)/"+title+"/")]
-    assert len(manual) == 70
+    assert len(manual) == 80
     for key in manual:
         entries = json.loads(kit.read(key))["cursors"]
         assert len({entry["cursor_id"] for entry in entries}) == 49
@@ -53,8 +53,8 @@ def separate(kit, cur, slug, title, target):
                 output.writestr(f"divine-prisma-{slug}/YoloMouse/"+key[len(prefix):], cur.read(key))
     with ZipFile(tmp) as archive:
         assert archive.testzip() is None
-        assert sum(key.endswith(".cur") for key in archive.namelist()) == 1680
-        assert sum(key.endswith("/settings.json") for key in archive.namelist()) == 70
+        assert sum(key.endswith(".cur") for key in archive.namelist()) == 1920
+        assert sum(key.endswith("/settings.json") for key in archive.namelist()) == 80
     tmp.replace(target)
 
 

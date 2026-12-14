@@ -8,7 +8,24 @@ Cursores para **Guild Wars 2 no Windows**, criados pela guilda DIVINE. Escolha u
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | [![classico](docs/previas/setas/classico.png)](docs/previas/classico/previa.png) | [![magia-espectral](docs/previas/setas/magia-espectral.png)](docs/previas/magia-espectral.png) | [![bronze-esmaltado](docs/previas/setas/bronze-esmaltado.png)](docs/previas/bronze-esmaltado.png) | [![orquidea](docs/previas/setas/orquidea.png)](docs/previas/orquidea.png) | [![celestial](docs/previas/setas/celestial.png)](docs/previas/celestial.png) | [![eclipse-celestial](docs/previas/setas/eclipse-celestial.png)](docs/previas/eclipse-celestial.png) | [![lotus-ancestral](docs/previas/setas/lotus-ancestral.png)](docs/previas/lotus-ancestral.png) |
 
-Clique em uma seta para ver a edição completa. Cada uma inclui **20 desenhos**, sete cores, cinco tamanhos de 32 a 128 px e duas aparências, Normal e Contorno branco.
+Clique em uma seta para ver a edição completa. Cada uma inclui **20 desenhos**, oito cores, cinco tamanhos de 32 a 128 px e duas aparências, Normal e Contorno branco.
+
+## Pérola nas sete edições · v2.1.0
+
+**Pérola** é a oitava cor. O Clássico ganhou reflexos de marfim, a Orquídea tem pétalas rosadas e o Eclipse Celestial combina branco com sombras lilases. **Prata** continua disponível com seus tons frios.
+
+Já usa o Divine Prisma? Feche o jogo, extraia o [kit atualizado](https://github.com/divinegw/divine-prisma/releases/latest/download/divine-prisma-kit.zip) em uma pasta nova e abra `Instalar.bat`. Selecione sua edição, escolha **Cor → Pérola** e clique em **Instalar cursores**. Você pode atualizar sem desinstalar a versão anterior.
+
+<details>
+<summary>Comparar Prata e Pérola nas sete edições</summary>
+
+A primeira seta de cada linha é Prata. Os demais exemplos mostram Pérola, incluindo a seta em 48 px sobre fundos escuro e claro.
+
+![Comparação das setas Prata e Pérola, martelo e reviver nas sete edições](docs/previas/perola.png)
+
+[Ver os 20 desenhos do Clássico em Pérola](docs/previas/classico/previa-perola.png)
+
+</details>
 
 ## Instalar com Nexus
 
@@ -76,6 +93,8 @@ Extraia o [pacote CUR](https://github.com/divinegw/divine-prisma/releases/latest
 Os desenhos usam [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) e os scripts usam MIT. Consulte a [licença](LICENSE). Projeto independente, sem afiliação com ArenaNet, NCSOFT ou o autor do Custom Cursors. O uso de addons é por conta do jogador.
 
 ## English
+
+**New in v2.1.0** — Pearl is available in all seven editions alongside Silver. [Compare the two colours](docs/previas/perola.png). To upgrade, close the game, extract the new kit to a fresh folder, run `Instalar.bat`, choose **Pearl** and click **Install cursors**.
 
 **[Download the Windows installer](https://github.com/divinegw/divine-prisma/releases/latest/download/divine-prisma-kit.zip)** · [CUR files for YoloMouse](https://github.com/divinegw/divine-prisma/releases/latest/download/divine-prisma-cur.zip) · [Full English guide](kit/README.txt)
 

@@ -83,7 +83,17 @@ def sources(slug, out):
     return sprites
 
 
-def tint(sprite, base, color):
+# As flores mantêm a lâmina de marfim. Nas duas edições celestes
+# a pérola substitui o ouro, preservando o céu e a lua.
+PEARL = {
+    "orquidea": ("#261020", "#915065", "#F5CEBC", "#FFEFDC", "#FFFFFC"),
+    "lotus-ancestral": ("#221026", "#805379", "#E8C8C6", "#FFEDD8", "#FFFEF7"),
+    "celestial": ("#171420", "#745953", "#DDB897", "#FFF3DC", "#FFFFFF"),
+    "eclipse-celestial": ("#180F2F", "#655084", "#E2D3DF", "#FFF2DC", "#FFFFFE"),
+}
+
+
+def tint(sprite, base, color, slug):
     if base == color:
         return sprite
     data = np.array(sprite)
@@ -93,7 +103,7 @@ def tint(sprite, base, color):
     # Preserva marfim e ferragens das flores e o fundo índigo das edições solares.
     chroma = np.minimum(r-g, b-g) if base == "rosa" else r-b
     amount = np.clip((chroma-3)/28, 0, 1) if base else np.ones_like(r)
-    stops = np.array([ImageColor.getrgb(s) for s in RAMPS[color]])
+    stops = np.array([ImageColor.getrgb(s) for s in (PEARL[slug] if color == "perola" else RAMPS[color])])
     v = rgb.max(axis=1)*.58 + rgb.min(axis=1)*.42
     target = np.stack([np.interp(v, [0, 65, 140, 211, 255], c) for c in stops.T], axis=1)
     data[visible, :3] = np.rint(rgb+(target-rgb)*amount[:, None]).astype(np.uint8)
@@ -120,13 +130,13 @@ def build(slug):
         sprites = sources(slug, Path(tmp))
     manifest = {}
     for color in COLOR_NAMES:
-        pointer = tint(sprites["seta"], base, color)
+        pointer = tint(sprites["seta"], base, color, slug)
         for name in LABELS:
             if name.startswith("craft-"):
                 state = "verde" if name == "craft-perto" else "vermelho"
-                sprite = pair(pointer, tint(sprites["reciclar"], None, state), slug, name)
+                sprite = pair(pointer, tint(sprites["reciclar"], None, state, slug), slug, name)
             else:
-                sprite = tint(sprites[name], base, color)
+                sprite = tint(sprites[name], base, color, slug)
                 if name in ("fala", "engrenagem", "lupa", "girar", "alvo"):
                     sprite = pair(pointer, sprite, slug, name)
             extent = max(sprites["redim-h"].size) if name in ROTATIONS else None
@@ -139,7 +149,7 @@ def build(slug):
             side = info["size"]
             scale = .72 if "-brilho-" in key else .9
             info["hotspot"] = [side//2, round(side*((1-scale)/2+scale*cross*emblem.height/max(emblem.size)))]
-    assert len(manifest) == 1400
+    assert len(manifest) == 1600
     (out/"hotspots.json").write_text(json.dumps(manifest, indent=1)+"\n", encoding="utf8")
     preview(out, title, base)
 

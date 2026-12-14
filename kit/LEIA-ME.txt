@@ -1,7 +1,7 @@
 Divine Prisma: cursores prismáticos para Guild Wars 2
 ===================================================
 
-Cursores da guilda DIVINE. Cada edição tem 20 desenhos em sete cores,
+Cursores da guilda DIVINE. Cada edição tem 20 desenhos em oito cores,
 com versões Normal e Contorno branco nos tamanhos 32, 48, 64, 96 e 128 px.
 As prévias por edição ficam na raiz do kit e em _arquivos\previas.
 

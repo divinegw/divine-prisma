@@ -15,7 +15,7 @@ ART_SCALE = 0.90
 HALO_ART_SCALE = 0.80  # acompanha ESCALA_SEM_HALO do instalador
 HALO_RADIUS = 0.033 * MASTER
 COLOR_NAMES = {
-    "roxo": "Roxo", "ciano": "Ciano", "dourado": "Dourado", "prata": "Prata",
+    "roxo": "Roxo", "ciano": "Ciano", "dourado": "Dourado", "prata": "Prata", "perola": "Pérola",
     "rosa": "Rosa", "verde": "Verde", "vermelho": "Vermelho",
 }
 POINTED = {
@@ -110,7 +110,7 @@ def with_halo(ink):
     return Image.alpha_composite(halo, ink)
 
 
-def frame(name, sprite, has_halo, shared_extent=None):
+def frame(name, sprite, has_halo, shared_extent=None, pearl_edge=None):
     fraction = ART_SCALE * (HALO_ART_SCALE if has_halo else 1)
     scale = MASTER * fraction / (shared_extent or max(sprite.size))
     width, height = (round(value * scale) for value in sprite.size)
@@ -120,15 +120,24 @@ def frame(name, sprite, has_halo, shared_extent=None):
         x, y = (MASTER - width) // 2, (MASTER - height) // 2
     ink = Image.new("RGBA", (MASTER, MASTER))
     ink.alpha_composite(sprite.resize((width, height), Image.Resampling.LANCZOS), (x, y))
+    if pearl_edge:
+        # Faixa interna antes do halo. O alfa e o ponto de clique ficam intactos.
+        rgb = np.array(ink)
+        distance = ndimage.distance_transform_edt(rgb[..., 3] >= 96)
+        strength = .91 * np.clip((MASTER * fraction * .021 - distance) / 5, 0, 1)
+        mask = (strength > 0) & (rgb[..., 3] > 0)
+        mix = strength[mask, None]
+        rgb[mask, :3] = np.rint(rgb[mask, :3] * (1-mix) + pearl_edge * mix).astype(np.uint8)
+        ink = Image.fromarray(rgb)
     tip = click_point(name, sprite)
     hotspot = None if tip is None else (x + tip[0] * width / sprite.width, y + tip[1] * height / sprite.height)
     return (with_halo(ink) if has_halo else ink), hotspot
 
 
-def export_cursor(out, manifest, name, sprite, color="verde", shared_extent=None):
+def export_cursor(out, manifest, name, sprite, color="verde", shared_extent=None, pearl_edge=None):
     (out / name).mkdir(exist_ok=True)
     for has_halo in (False, True):
-        art, point = frame(name, sprite, has_halo, shared_extent)
+        art, point = frame(name, sprite, has_halo, shared_extent, pearl_edge)
         tag = f"{color}-brilho" if has_halo else color
         for size in SIZES:
             path = f"{name}/gw2-{name}-{tag}-{size}.png"
@@ -149,15 +158,15 @@ def preview(pack, edition, base="verde"):
     canvas = Image.new("RGB", (1160, 985), "#101d1b")
     draw = ImageDraw.Draw(canvas)
     draw.text((28, 17), f"Divine Prisma · {edition}", font=font(35, True), fill="#eef9f3")
-    draw.text((30, 65), "20 cursores · 7 cores · versões normal e com halo branco",
+    draw.text((30, 65), "20 cursores · 8 cores · versões normal e com halo branco",
               font=font(16), fill="#a9c9bb")
     for i, (color, label) in enumerate(COLOR_NAMES.items()):
-        x = 26 + i * 159
-        draw.rounded_rectangle((x, 105, x + 151, 213), radius=10, fill="#182925")
-        draw.text((x + 76, 124), label, font=font(14, True), fill="#d2eadf", anchor="mm")
+        x = 24 + i * 140
+        draw.rounded_rectangle((x, 105, x + 134, 213), radius=10, fill="#182925")
+        draw.text((x + 67, 124), label, font=font(14, True), fill="#d2eadf", anchor="mm")
         for offset, name in enumerate(("seta", "martelo", "reviver")):
             with Image.open(pack / name / f"gw2-{name}-{color}-48.png") as sprite:
-                canvas.paste(sprite, (x + 4 + 48 * offset, 147), sprite)
+                canvas.paste(sprite, (x + 43 * offset, 147), sprite)
     draw.text((30, 235), f"Todos os desenhos em {base} · 96 px e 48 px com e sem halo",
               font=font(16), fill="#a9c9bb")
     for i, (name, label) in enumerate(LABELS.items()):
@@ -195,14 +204,17 @@ def render(masters, out, edition, recolor):
     arrows = salvage_arrows(salvage)
     manifest = {}
     for color, color_name in COLOR_NAMES.items():
+        edge = None
+        if color == "perola":
+            edge = (41, 24, 59) if edition == "Magia espectral" else (52, 28, 17)
         for name, sprite in sources.items():
             if name == "craft-perto":
                 continue
             shared = max(resize_arrow.size) if name in ROTATIONS else None
-            export_cursor(out, manifest, name, recolor(sprite, color), color, shared_extent=shared)
+            export_cursor(out, manifest, name, recolor(sprite, color), color, shared_extent=shared, pearl_edge=edge)
         available = recolor(salvage, color, ~arrows)
-        export_cursor(out, manifest, "craft-perto", available, color)
-        export_cursor(out, manifest, "craft-longe", recolor(available, "vermelho", arrows), color)
+        export_cursor(out, manifest, "craft-perto", available, color, pearl_edge=edge)
+        export_cursor(out, manifest, "craft-longe", recolor(available, "vermelho", arrows), color, pearl_edge=edge)
         print(f"{color_name} exportado", flush=True)
     (out / "hotspots.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
     preview(out, edition)

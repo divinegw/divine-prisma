@@ -8,10 +8,19 @@ $null = New-Item -ItemType Directory -Path "$game\addons"
 try {
     $null = New-Item -ItemType File -Path "$game\Gw2-64.exe","$game\addons\Custom_Cursors.dll"
     $settings = Get-SettingsPath $game
+    # Simula os dois estados apenas no processo deste teste e na pasta fictícia.
+    function Test-GameRunning { return $script:simuladoAberto }
+    $script:simuladoAberto = $true
+    $blocked = $false
+    try { $null = Install-Pack $game perola 48 $false $false classico normal }
+    catch { $blocked = $_.Exception.Message -match 'Guild Wars 2' }
+    if (-not $blocked -or (Test-Path -LiteralPath $settings)) { throw 'Jogo aberto' }
+    $script:simuladoAberto = $false
     foreach ($ed in $EDICOES) {
-        $null = Install-Pack $game rosa 48 $true $false $ed branco
+        $null = Install-Pack $game perola 48 $true $false $ed branco
         $cfg = Read-Settings $settings
         if ($cfg.cursors.Count -ne 49) { throw "IDs: $ed" }
+        if (-not ($cfg.cursors.file_path -match 'gw2-seta-perola-brilho-48.png')) { throw "Pérola: $ed" }
         foreach ($entry in $cfg.cursors) {
             if (-not [IO.File]::Exists((Join-Path $game $entry.file_path))) { throw $entry.file_path }
         }

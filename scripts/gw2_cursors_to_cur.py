@@ -15,7 +15,7 @@ from collections import defaultdict
 from PIL import Image
 
 PACK, OUT = sys.argv[1], sys.argv[2]
-NOMES = {"roxo": "Roxo", "ciano": "Ciano", "dourado": "Dourado", "prata": "Prata",
+NOMES = {"roxo": "Roxo", "ciano": "Ciano", "dourado": "Dourado", "prata": "Prata", "perola": "Pérola",
          "rosa": "Rosa", "verde": "Verde", "vermelho": "Vermelho"}
 hot = json.load(open(os.path.join(PACK, "hotspots.json"), encoding="utf-8"))
 

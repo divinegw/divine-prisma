@@ -4,7 +4,7 @@
 #   instalar.ps1 -Cor rosa -Edicao magia-espectral -Contorno branco [-Tamanho 48] [-AliadoVerde] [-PastaJogo "D:\Guild Wars 2"]
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet('roxo', 'ciano', 'dourado', 'prata', 'rosa', 'verde', 'vermelho')]
+    [ValidateSet('roxo', 'ciano', 'dourado', 'prata', 'perola', 'rosa', 'verde', 'vermelho')]
     [string]$Cor,
     [ValidateSet(32, 48, 64, 96, 128)]
     [int]$Tamanho = 48,

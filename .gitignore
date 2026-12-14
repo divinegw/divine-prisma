@@ -1,6 +1,7 @@
 dist/
 pack/
 arquivo/
+referencia/
 __pycache__/
 *.pyc
 # Configurações locais e arquivos de trabalho

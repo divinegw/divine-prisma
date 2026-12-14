@@ -29,7 +29,7 @@ $EDICAO_PADRAO = if ($EDICOES.Count) { $EDICOES[0] } else { 'classico' }
 $PACK_REL_ANTIGO = 'addons/CustomCursors/cursors/gw2-facetado'
 $PACK_RELS = @(foreach ($edicao in $EDICOES) { "addons/CustomCursors/cursors/$($PACK_NAMES[$edicao])" })
 if ('classico' -in $EDICOES) { $PACK_RELS += $PACK_REL_ANTIGO }
-$CORES = @('roxo', 'ciano', 'dourado', 'prata', 'rosa', 'verde', 'vermelho')
+$CORES = @('roxo', 'ciano', 'dourado', 'prata', 'perola', 'rosa', 'verde', 'vermelho')
 $TAMANHOS = @(32, 48, 64, 96, 128)
 # Sem halo (contraste Desligado) o desenho ocupa o quadro todo; com halo (Baixo/Alto)
 # ocupa ~80% dele. Para o cursor ter o mesmo tamanho na tela nos três modos, os
@@ -299,7 +299,7 @@ function Install-Pack([string]$game, [string]$Cor, [int]$Tamanho, [bool]$AliadoV
     try {
         $files = @([IO.Directory]::GetFiles($source, '*', [IO.SearchOption]::AllDirectories))
         $images = @($files | Where-Object { [IO.Path]::GetFileName($_) -like 'gw2-*.png' })
-        if ($images.Count -ne 1400) {
+        if ($images.Count -ne 1600) {
             Stop-Kit 'Edição incompleta. Extraia o ZIP inteiro em uma pasta nova.' 'Incomplete edition. Extract the entire ZIP to a new folder.'
         }
         $folders = @{}

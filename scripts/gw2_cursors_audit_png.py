@@ -4,8 +4,8 @@ import json, sys, zipfile
 root=Path(sys.argv[1])
 manifest=json.loads((root/"hotspots.json").read_text(encoding="utf-8"))
 types={p.split("/")[0] for p in manifest}
-assert len(types)==20 and len(manifest)==1400
-assert len(list(root.glob("*/*.png")))==1400
+assert len(types)==20 and len(manifest)==1600
+assert len(list(root.glob("*/*.png")))==1600
 for rel,info in manifest.items():
     with Image.open(root/rel) as im:
         n=info["size"]
@@ -20,5 +20,5 @@ with zipfile.ZipFile(dest,"w",zipfile.ZIP_DEFLATED,compresslevel=6) as z:
     for extra in ("hotspots.json","_previa.png"):
         z.write(root/extra,extra)
 with zipfile.ZipFile(dest) as z:
-    assert z.testzip() is None and len(z.namelist())==1402
+    assert z.testzip() is None and len(z.namelist())==1602
 print(f"{len(manifest)} PNGs validados; ZIP: {dest}")

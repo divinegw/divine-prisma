@@ -18,10 +18,12 @@ O instalador fica em `kit/_instalador`: `janela.ps1` (a janela), `divine-ui.cs` 
 
 ### Montar a distribuição unificada
 
+Para manter o desenho publicado do Clássico, extraia o [kit da versão 2.0.0](https://github.com/divinegw/divine-prisma/releases/download/v2.0.0/divine-prisma-kit.zip) em `referencia/`. O argumento `--base` reaproveita os PNGs e os pontos de clique e gera Pérola a partir do Prata. Sem esse argumento, o gerador desenha uma variante experimental com silhuetas diferentes.
+
 Execute da raiz do projeto. A última etapa cria um ZIP independente por nova edição em `dist/edicoes/`, com instalador, configurações manuais e cursores para YoloMouse. Consulte as [fontes das quatro famílias](README.md).
 
 ```powershell
-python scripts/gw2_cursors.py pack/classico --sheet pack/classico/_previa.png
+python scripts/gw2_cursors.py pack/classico --base "referencia/divine-prisma-kit/_arquivos/divine-prisma" --sheet pack/classico/_previa.png
 python scripts/gw2_cursors_magia_espectral.py docs/edicoes/magia-espectral/mestres pack/magia-espectral
 python scripts/gw2_cursors_bronze_esmaltado.py docs/edicoes/bronze-esmaltado/mestres pack/bronze-esmaltado
 python scripts/gw2_cursors_familias.py
@@ -41,11 +43,12 @@ python scripts/gw2_cursors_to_cur.py pack/lotus-ancestral 'dist/divine-prisma-cu
 python scripts/gw2_cursors_check_cur.py 'dist/divine-prisma-cur/Lótus Ancestral'
 python scripts/gw2_cursors_build_kit.py pack/classico kit dist --espectral-pack pack/magia-espectral --bronze-pack pack/bronze-esmaltado --familias pack
 python scripts/gw2_cursors_edicoes.py
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/previa-perola.ps1
 ```
 
 ### Teste do instalador
 
-Com o jogo fechado, execute `powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/testar-instalador.ps1`. O teste cria uma pasta temporária dentro de `dist/` e simula instalação, troca de edição, backup e desinstalação. Também verifica a recusa de um JSON sem a lista de cursores. Não usa a pasta real do jogo.
+O teste simula o jogo aberto e fechado. Execute `powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/testar-instalador.ps1`. O teste cria uma pasta temporária dentro de `dist/` e simula instalação, troca de edição, backup e desinstalação. Também verifica a recusa de um JSON sem a lista de cursores. Não usa a pasta real do jogo.
 
 Publique os dois ZIPs de `dist/`, os quatro de `dist/edicoes/` e o arquivo consolidado `dist/SHA256.txt` em uma release. Mantenha os binários gerados fora do Git.
 

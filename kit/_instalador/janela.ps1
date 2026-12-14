@@ -20,10 +20,10 @@ $NOMES_EDICAO = @{
 }
 $NOMES_CONTORNO = [ordered]@{ normal = (T 'Normal' 'Normal'); branco = (T 'Contorno branco' 'White outline') }
 $NOMES = [ordered]@{
-    roxo = (T 'Roxo' 'Purple'); ciano = (T 'Ciano' 'Cyan'); dourado = (T 'Dourado' 'Gold'); prata = (T 'Prata' 'Silver')
+    roxo = (T 'Roxo' 'Purple'); ciano = (T 'Ciano' 'Cyan'); dourado = (T 'Dourado' 'Gold'); prata = (T 'Prata' 'Silver'); perola = (T 'Pérola' 'Pearl')
     rosa = (T 'Rosa' 'Pink'); verde = (T 'Verde' 'Green'); vermelho = (T 'Vermelho' 'Red')
 }
-$AMOSTRAS = @{ roxo = '#AD86F8'; ciano = '#61D4ED'; dourado = '#EBC370'; prata = '#C8D3DF'
+$AMOSTRAS = @{ roxo = '#AD86F8'; ciano = '#61D4ED'; dourado = '#EBC370'; prata = '#C8D3DF'; perola = '#FFF0D6'
               rosa = '#EF86BB'; verde = '#8CD28B'; vermelho = '#EF7A7A' }
 $script:Edicao = $EDICAO_PADRAO
 $script:Cor = if ($script:Edicao -eq 'classico') { 'dourado' } else { 'verde' }
@@ -122,10 +122,10 @@ $null = New-Label $form (T 'Cor' 'Colour') 28 215 200 23 $P::Text $F_SECAO
 $botoesCor = @{}
 $x = 28
 foreach ($c in $NOMES.Keys) {
-    $option = New-Escolha $form $NOMES[$c] 'cor' $c $x 244 70 55
+    $option = New-Escolha $form $NOMES[$c] 'cor' $c $x 244 62 55
     $option.Font = $F_PEQUENA; $option.Swatch = [System.Drawing.ColorTranslator]::FromHtml($AMOSTRAS[$c])
     $botoesCor[$c] = $option
-    $x += 77
+    $x += 67
 }
 $null = New-Label $form (T 'Aparência' 'Appearance') 28 321 228 23 $P::Text $F_SECAO
 $null = New-Label $form (T 'Tamanho' 'Size') 296 321 260 23 $P::Text $F_SECAO

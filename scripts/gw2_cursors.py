@@ -1,7 +1,7 @@
 """Pacote original de cursores no estilo prismático/metálico do GW2 (v2).
 
 Gera todos os tipos de cursor (seta, fala, engrenagem, mãos, alvos, martelo,
-lupa, redimensionar, craft...) em 7 cores, versão normal e com brilho, em
+lupa, redimensionar, craft...) em 8 cores, versão normal e com brilho, em
 vários tamanhos. Cada tipo vai para a sua subpasta.
 
 uso: python gw2_cursors.py <pasta_saida> [--sheet previa.png] [--only tipo1,tipo2]
@@ -35,6 +35,7 @@ PALETTES = {
     # nome: (claro, médio, escuro, sombra)
     "dourado": ("#FFF8DB", "#FFC45E", "#B77824", "#3D210A"),
     "vermelho": ("#FFF0E7", "#FF6657", "#B22B25", "#400B10"),
+    "perola": ("#FFFDF9", "#FFF2D7", "#C89981", "#453043"),
     "prata": ("#FFFFFF", "#C9D2DB", "#6F7C88", "#2B333B"),
     "ciano": ("#E9FFFF", "#39E1FF", "#087EAB", "#073044"),
     "verde": ("#F4FFDA", "#A5EF45", "#438E19", "#17350A"),
@@ -938,6 +939,50 @@ def premul_resize(im, size):
     return Image.fromarray(np.clip(b, 0, 255).astype(np.uint8), "RGBA")
 
 
+def extend_classic(base):
+    """Preserva as formas aprovadas e os pontos de clique do kit 2.0."""
+    from pathlib import Path
+    from shutil import copyfile
+    from PIL import ImageColor
+
+    base = Path(base)
+    output = Path(OUT)
+    data = json.loads((base / "hotspots.json").read_text(encoding="utf-8"))
+    silver = [key for key in data if "-prata-" in key]
+    if len(silver) != len(TYPES) * len(SIZES) * 2:
+        raise ValueError("O kit de referência não contém o Prata completo.")
+    tones = np.array([ImageColor.getrgb(c) for c in reversed(PALETTES["perola"])])
+    for rel, info in list(data.items()):
+        if "-perola-" in rel:
+            continue
+        dest = output / rel
+        dest.parent.mkdir(exist_ok=True)
+        if dest.resolve() != (base / rel).resolve():
+            copyfile(base / rel, dest)
+        if "-prata-" not in rel:
+            continue
+        with Image.open(dest) as im:
+            pixels = np.array(im.convert("RGBA"))
+        rgb = pixels[:, :, :3].astype(float)
+        # O Prata tem sombras frias. Protege o contorno, o halo neutro
+        # e as cores fixas dos símbolos de reciclagem.
+        red, green, blue = rgb.transpose(2, 0, 1)
+        weight = np.clip((blue-red)/8, 0, 1) * (green >= red) * (blue >= green)
+        light = rgb @ np.array([.2126, .7152, .0722])
+        target = np.stack([np.interp(light, [50, 122, 209, 255], c) for c in tones.T], axis=-1)
+        pixels[:, :, :3] = np.rint(rgb + (target-rgb)*weight[..., None]).astype(np.uint8)
+        key = rel.replace("-prata-", "-perola-")
+        Image.fromarray(pixels).save(output / key, optimize=True)
+        data[key] = info
+    for key, info in data.items():
+        if info["size"] == 64:
+            name = key.split("/")[0]
+            tag = key.split("/gw2-"+name+"-")[1].removesuffix("-64.png")
+            with Image.open(output / key) as im:
+                sheet.setdefault(name, {})[tag] = im.copy()
+    return data
+
+
 only = None
 if "--only" in sys.argv:
     only = set(sys.argv[sys.argv.index("--only") + 1].split(","))
@@ -948,8 +993,11 @@ if "--colors" in sys.argv:
 
 manifest = {}
 sheet = {}  # tipo -> {tag: img64}
+if "--base" in sys.argv:
+    manifest = extend_classic(sys.argv[sys.argv.index("--base") + 1])
+    only = set()
 for tname, (fn, hot, goff) in TYPES.items():
-    if only and tname not in only:
+    if only is not None and tname not in only:
         continue
     os.makedirs(os.path.join(OUT, tname), exist_ok=True)
     corner = hot in ("canto", "canto-fixo")

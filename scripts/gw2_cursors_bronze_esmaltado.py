@@ -1,4 +1,4 @@
-"""Aplica as sete paletas ao esmalte e exporta os cursores Bronze esmaltado."""
+"""Aplica as oito paletas ao esmalte e exporta os cursores Bronze esmaltado."""
 
 import numpy as np
 from PIL import Image, ImageColor
@@ -10,6 +10,7 @@ ENAMEL = {
     "roxo": ("#170d28", "#4f2185", "#7e41c5", "#bb82f2", "#f5e8ff"),
     "ciano": ("#041b2a", "#0d5975", "#169fc2", "#6bd8ef", "#e3fbff"),
     "dourado": ("#292005", "#74600b", "#c89e1b", "#f6d452", "#fff4bd"),
+    "perola": ("#231820", "#79605C", "#DCC2A2", "#FFF2D3", "#FFFFFB"),
     "prata": ("#171f28", "#4d6375", "#8299ae", "#bacad6", "#f7fbff"),
     "rosa": ("#281024", "#80234e", "#c83d7b", "#ff91b9", "#ffe7ef"),
     "vermelho": ("#290c17", "#891e2c", "#cb293d", "#f3767e", "#ffe8dd"),

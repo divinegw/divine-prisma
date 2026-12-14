@@ -1,7 +1,7 @@
 Divine Prisma · Magia espectral
 ===============================
 
-São 20 desenhos de cursor em roxo, ciano, dourado, prata, rosa, verde e
+São 20 desenhos de cursor em roxo, ciano, dourado, prata, pérola, rosa, verde e
 vermelho, cada um em versão normal e com brilho branco nos tamanhos 32,
 48, 64, 96 e 128 px. A seta de inimigo é vermelha. O símbolo circular de
 reciclagem fica verde quando disponível e vermelho quando indisponível.

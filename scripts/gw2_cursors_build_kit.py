@@ -40,7 +40,7 @@ if args.familias:
     from gw2_cursors_familias import EDITIONS
     for slug, (title, *_) in EDITIONS.items():
         EDICOES.append((args.familias / slug, f"divine-prisma-{slug}", title))
-CORES = [("roxo", "Roxo"), ("ciano", "Ciano"), ("dourado", "Dourado"), ("prata", "Prata"),
+CORES = [("roxo", "Roxo"), ("ciano", "Ciano"), ("dourado", "Dourado"), ("prata", "Prata"), ("perola", "Pérola"),
          ("rosa", "Rosa"), ("verde", "Verde"), ("vermelho", "Vermelho")]
 TAMANHOS = [32, 48, 64, 96, 128]
 KIT = os.path.join(DIST, f"{PACK_NAME}-kit")
@@ -152,16 +152,16 @@ for pack, _, title in EDICOES:
     folder = Path(pack)
     entries = json.loads((folder / "hotspots.json").read_text(encoding="utf8"))
     actual = {f.relative_to(folder).as_posix() for f in folder.glob("*/*.png")}
-    if len(entries) != 1400 or set(entries) != actual:
-        raise SystemExit(f"{title}: confira os 20 desenhos e os 1.400 PNGs antes de empacotar.")
+    if len(entries) != 1600 or set(entries) != actual:
+        raise SystemExit(f"{title}: confira os 20 desenhos e os 1.600 PNGs antes de empacotar.")
 cur_root = Path(DIST, f"{PACK_NAME}-cur")
 if cur_root.is_dir():
     expected = set()
     for _, _, title in EDICOES:
         folder = cur_root / title if UNIFICADO else cur_root
         manifest = json.loads((folder / "hotspots-cur.json").read_text(encoding="utf8"))
-        if len(manifest) != 1680:
-            raise SystemExit(f"{title}: gere os 1.680 arquivos .cur antes de empacotar.")
+        if len(manifest) != 1920:
+            raise SystemExit(f"{title}: gere os 1.920 arquivos .cur antes de empacotar.")
         expected.update(folder / name for name in manifest)
     if expected != set(cur_root.rglob("*.cur")):
         raise SystemExit("Há arquivos .cur ausentes ou antigos. Gere uma distribuição em uma pasta limpa.")
@@ -275,7 +275,7 @@ def zipdir(folder, zpath, root_name):
 CUR_README = r"""Divine Prisma: cursores .cur / .cur cursors
 ===========================================
 
-Uma pasta por cor (Ciano, Dourado, Prata, Rosa, Roxo, Verde, Vermelho).
+Uma pasta por cor (Ciano, Dourado, Prata, Pérola, Rosa, Roxo, Verde, Vermelho).
 Dentro de cada uma:
 
   previa-<cor>.png      os desenhos daquela cor e os 5 tamanhos
@@ -292,7 +292,7 @@ jogo. Copie a pasta do tamanho que quiser (ex.: Verde\48 px) para a pasta de
 cursores do YoloMouse e, no jogo, aperte Ctrl+Alt+C sobre cada cursor para
 escolher o desenho. Ainda não testado dentro do YoloMouse.
 
-One folder per colour (roxo purple, ciano cyan, dourado gold, prata silver,
+One folder per colour (roxo purple, ciano cyan, dourado gold, prata silver, perola pearl,
 rosa pink, verde green, vermelho red), each with a preview, one subfolder per
 size (32-128 px) and "todos os tamanhos" (all sizes in each .cur).
 "-brilho" = glow (white outline). For YoloMouse: copy the size folder you want

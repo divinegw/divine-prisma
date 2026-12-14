@@ -1,7 +1,7 @@
 Divine Prisma: prismatic cursors for Guild Wars 2
 ===============================================
 
-Original cursors by the DIVINE guild. Each edition has 20 designs in seven
+Original cursors by the DIVINE guild. Each edition has 20 designs in eight
 colours, with Normal and White outline variants at 32, 48, 64, 96 and 128 px.
 Find the edition previews at the top of the kit or inside _arquivos\previas.
 

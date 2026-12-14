@@ -12,7 +12,7 @@
 | [Visibilidade](visibilidade) | Estudo de contraste, capturas e teste local. |
 | [Desenvolvimento](desenvolvimento.md) | Geração, teste do instalador e mapa dos 49 IDs. |
 
-Cada edição gera 1.400 PNGs e 1.680 arquivos CUR, incluindo os arquivos com cinco tamanhos. A pasta local `pack/` contém os PNGs. A distribuição atual fica em `dist/`, com os ZIPs individuais em `dist/edicoes/`.
+Cada edição gera 1.600 PNGs e 1.920 arquivos CUR, incluindo os arquivos com cinco tamanhos. A pasta local `pack/` contém os PNGs. A distribuição atual fica em `dist/`, com os ZIPs individuais em `dist/edicoes/`.
 
 ## Edições e prioridades
 
@@ -31,7 +31,7 @@ Cada edição gera 1.400 PNGs e 1.680 arquivos CUR, incluindo os arquivos com ci
 
 O [gerador](../scripts/gw2_cursors_familias.py) combina os mestres de seta, martelo e reviver com doze símbolos por edição. Nas pranchas da Orquídea, Celestial e Eclipse Celestial, a mão fechada e a de apontar foram substituídas pelos desenhos de `maos.png`. Para a fechada do Eclipse Celestial, o [punho revisado](edicoes/eclipse-celestial/punho.png) tem prioridade. A Lótus usa as mãos da prancha original. Veja a [comparação final das mãos](previas/maos.png).
 
-O clique de reviver fica no centro da cruz. Apontar e ajustar usam a ponta do indicador. As setas circulares de reciclagem usam verde para disponível e vermelho para indisponível. Os atalhos manuais do addon continuam disponíveis para os desenhos opcionais. O [empacotador](../scripts/gw2_cursors_edicoes.py) verifica os 70 presets de cada nova família e monta quatro ZIPs independentes.
+O clique de reviver fica no centro da cruz. Apontar e ajustar usam a ponta do indicador. As setas circulares de reciclagem usam verde para disponível e vermelho para indisponível. Os atalhos manuais do addon continuam disponíveis para os desenhos opcionais. O [empacotador](../scripts/gw2_cursors_edicoes.py) verifica os 80 presets de cada nova família e monta quatro ZIPs independentes.
 
 ### Espaçamento das setas
 
@@ -41,7 +41,7 @@ O gerador ajusta a posição de cada símbolo à silhueta do ponteiro. A referê
 
 1. **Conceito.** Manter [referências originais](../arte/referencias) e registrar variações, decisão e motivo na pasta do estudo. Identificar uma única referência ativa por edição.
 2. **Protótipo.** Comparar primeiro a seta com o Clássico. Usar o [protocolo de combate](visibilidade/README.md), registrar resultados de jogadores separados das simulações e conferir a ponta em escala real.
-3. **Produção.** Usar o [gerador raster](../scripts/gw2_cursors_raster.py) para edições com mestres PNG. Manter os nomes dos desenhos e conferir o [mapa de IDs](../kit/_instalador/mapa.json). Gerar 20 desenhos × 7 cores × 5 tamanhos × 2 aparências por edição.
+3. **Produção.** Usar o [gerador raster](../scripts/gw2_cursors_raster.py) para edições com mestres PNG. Manter os nomes dos desenhos e conferir o [mapa de IDs](../kit/_instalador/mapa.json). Gerar 20 desenhos × 8 cores × 5 tamanhos × 2 aparências por edição.
 4. **Verificação.** Conferir transparência, limites do contorno, pontos de clique e prévias. O [auditor PNG](../scripts/gw2_cursors_audit_png.py) também escreve um ZIP no diretório pai do pack. O [verificador CUR](../scripts/gw2_cursors_check_cur.py) usa o Windows. Registrar separadamente testes no Nexus e no YoloMouse.
 5. **Entrega.** Seguir a [montagem unificada](desenvolvimento.md#montar-a-distribuição-unificada), conferir instruções em português e inglês, prévias, ZIPs e hashes. Manter pack/ e dist/ como saídas locais.
 
