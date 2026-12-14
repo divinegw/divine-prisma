@@ -1,15 +1,17 @@
 # Divine Prisma: instalador de linha de comando (a janela, janela.ps1, faz o mesmo).
 # Divine Prisma: command-line installer (the window, janela.ps1, does the same).
 #
-#   instalar.ps1 -Cor rosa [-Tamanho 48] [-AliadoVerde] [-PastaJogo "D:\Guild Wars 2"] [-SemPerguntas]
-#
-# Tamanho = cursor com halo (contraste Baixo/Alto); sem halo (Desligado) usa 80% disso.
+#   instalar.ps1 -Cor rosa -Edicao magia-espectral -Contorno branco [-Tamanho 48] [-AliadoVerde] [-PastaJogo "D:\Guild Wars 2"]
 param(
     [Parameter(Mandatory = $true)]
     [ValidateSet('roxo', 'ciano', 'dourado', 'prata', 'rosa', 'verde', 'vermelho')]
     [string]$Cor,
     [ValidateSet(32, 48, 64, 96, 128)]
     [int]$Tamanho = 48,
+    [ValidateSet('classico', 'magia-espectral', 'bronze-esmaltado', 'orquidea', 'celestial', 'eclipse-celestial', 'lotus-ancestral')]
+    [string]$Edicao,
+    [ValidateSet('normal', 'branco', 'jogo')]
+    [string]$Contorno = 'jogo',
     [switch]$AliadoVerde,
     [switch]$Forcar,          # instala mesmo sem detectar o Custom Cursors / install even if Custom Cursors isn't detected
     [string]$PastaJogo = '',
@@ -28,7 +30,8 @@ try {
         $r = Read-Host (T 'Instalar? (S/N)' 'Install? (Y/N)')
         if ($r -notmatch '^\s*[sSyY]') { Stop-Kit 'Cancelado. Nada foi alterado.' 'Cancelled. Nothing was changed.' }
     }
-    $null = Install-Pack $game $Cor $Tamanho $AliadoVerde.IsPresent $Forcar.IsPresent
+    if (-not $Edicao) { $Edicao = $EDICAO_PADRAO }
+    $null = Install-Pack $game $Cor $Tamanho $AliadoVerde.IsPresent $Forcar.IsPresent $Edicao $Contorno
 } catch {
     Say $_.Exception.Message $_.Exception.Message 'Red'
     exit 1

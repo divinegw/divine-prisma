@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divine Prisma · Busca visual</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10191c;color:#f3f6ee;font:17px/1.55 system-ui}
+main{max-width:1100px;margin:2vh auto;padding:24px}h1{font-size:clamp(32px,5vw,50px);letter-spacing:-.045em;margin:.2em 0}
+small,a{color:#8fe1bd}p{color:#ccdad9}button,select,input::file-selector-button{border:0;border-radius:6px;padding:10px 16px;font:inherit;background:#263a3e;color:white;cursor:pointer}
+button{background:#99e6bf;color:#102525;font-weight:bold}button:disabled{opacity:.45}
+section{padding:20px 0;border-top:1px solid #395053}input{max-width:100%}select{margin:0 16px 12px 6px}
+#campo{position:fixed;inset:0;cursor:none;background:#10191c center/cover no-repeat}
+#fixa{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:36px;text-shadow:0 1px 5px black}
+img{position:absolute}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #395053}
+
+h2{font-size:21px;margin:8px 0}p{margin:10px 0 18px}
+#opcoes{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+select{margin:0}#comparacao{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+#mapa{display:block;width:100%;cursor:crosshair;border-radius:6px}
+#pares{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#pares canvas{display:block;width:100%;border-radius:5px}
+#pares header{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:15px}
+#pares small{font-size:12px}#pares footer{display:grid;grid-template-columns:1fr 1fr;text-align:center;color:#ccdad9;font-size:13px}
+[hidden]{display:none!important}#resultado{overflow:auto}
+@media(max-width:900px){#comparacao{grid-template-columns:1fr}}
+@media(max-width:540px){#pares{grid-template-columns:1fr}main{padding:14px}}
+</style>
+<main>
+<small>DIVINE PRISMA　 /　 VISIBILIDADE</small>
+<h1>Onde está a seta?</h1>
+<p>Escolha uma captura de combate sem cursor ou cole com Ctrl+V. A imagem fica no navegador e preenche a janela com recorte central. Use tela cheia, mantenha o zoom e a escala da tela constantes.</p>
+<section><input id="arquivo" type="file" accept="image/png,image/jpeg,image/webp">
+<div id="opcoes">
+<label>Tamanho <select id="tamanho"><option>48</option><option>64</option></select> px</label>
+<label>Contorno <select id="modo">
+<option value="estudo">Como no estudo</option><option value="normal">Sem halo</option>
+<option value="branco">Branco</option><option value="ambos">Ambos na rodada</option></select></label>
+<button id="inicio" disabled>Iniciar 32 tentativas</button>
+</div>
+<p id="nota"></p>
+<div id="comparacao" hidden>
+<div><h2>Escolha o ponto da luta</h2>
+<p>Clique na captura para mudar o recorte das oito setas. As pontas ficam alinhadas no mesmo ponto.</p>
+<canvas id="mapa" aria-label="Selecionar região da captura"></canvas></div>
+<div id="pares"></div>
+</div>
+</section>
+<section><h2>Busca cronometrada</h2>
+<p>Olhe para o centro. Quando encontrar a seta verde, pressione a tecla do quadrante. Você tem 3 segundos. Use Esc para cancelar.</p>
+<table><tr><td>1　↖ Superior esquerdo</td><td>2　↗ Superior direito</td></tr>
+<tr><td>3　↙ Inferior esquerdo</td><td>4　↘ Inferior direito</td></tr></table></section>
+<p id="aviso" role="status"></p>
+<div id="resultado"></div>
+</main>
+<div id="campo" hidden><span id="fixa">+</span></div>
+<script src="setas.js"></script>
+<script>
+const el=id=>document.getElementById(id)
+const campo=el('campo'), aviso=el('aviso'), inicio=el('inicio')
+const nomes={'classico':'Clássico','magia-espectral':'Magia espectral','bronze-esmaltado':'Bronze esmaltado',mosaico:'Mosaico'}
+let fila, atual, tempos, timer, t0, url, csv, pronto=false
+const imagens=setas.map(s=>{
+  const img=new Image()
+  img.src='data:image/png;base64,'+s.png
+  return {...s,img}
+})
+const modo=el('modo'), tamanho=el('tamanho'), mapa=el('mapa')
+let captura, ponto=[.5,.5]
+function estilo(id){
+  if(modo.value==='estudo')return id==='bronze-esmaltado'?'branco':'normal'
+  return modo.value==='ambos'?'normal':modo.value
+}
+function selecionadas(){
+  return imagens.filter(s=>s.size===Number(tamanho.value)&&
+    (modo.value==='ambos'||s.style===estilo(s.edition)))
+}
+const pares=Object.entries(nomes).map(([id,nome])=>{
+  const box=document.createElement('div')
+  box.innerHTML='<header>'+nome+'<small></small></header><canvas></canvas><footer><span>Original</span><span>Proposta</span></footer>'
+  el('pares').append(box)
+  return {id,canvas:box.querySelector('canvas'),legenda:box.querySelector('small')}
+})
+function desenhar(){
+  inicio.textContent='Iniciar '+selecionadas().length*4+' tentativas'
+  el('nota').textContent={
+    estudo:'O Bronze usa contorno branco. As outras três edições usam a versão normal.',
+    normal:'Todas as setas sem halo branco.',
+    branco:'Todas as setas com halo branco.',
+    ambos:'A prévia mostra as versões normais. A rodada inclui também as versões com halo branco.'
+  }[modo.value]
+  if(!captura)return
+  const w=captura.naturalWidth,h=captura.naturalHeight
+  mapa.width=Math.min(1200,w)
+  mapa.height=Math.max(1,Math.round(mapa.width*h/w))
+  const ctx=mapa.getContext('2d')
+  ctx.drawImage(captura,0,0,mapa.width,mapa.height)
+  ctx.beginPath()
+  ctx.arc(ponto[0]*mapa.width,ponto[1]*mapa.height,10,0,Math.PI*2)
+  ctx.lineWidth=6;ctx.strokeStyle='#132027';ctx.stroke()
+  ctx.lineWidth=3;ctx.strokeStyle='#afffd8';ctx.stroke()
+  const escala=Math.max(innerWidth/w,innerHeight/h)
+  for(const {id,canvas,legenda} of pares){
+    const style=estilo(id)
+    legenda.textContent=style==='normal'?'Normal':'Branco'
+    const lado=Math.floor(canvas.clientWidth/2)
+    if(!lado)continue
+    canvas.width=lado*2
+    canvas.height=150
+    const c=canvas.getContext('2d')
+    const x=Math.max(8,Math.floor(lado/2)-20),y=54
+    const dx=Math.round(Math.max(lado-w*escala,Math.min(0,x-ponto[0]*w*escala)))
+    const dy=Math.round(Math.max(150-h*escala,Math.min(0,y-ponto[1]*h*escala)))
+    for(const [n,version] of ['original','proposta'].entries()){
+      const s=imagens.find(a=>a.version===version&&a.edition===id&&a.style===style&&a.size===Number(tamanho.value))
+      c.save()
+      c.translate(n*lado,0)
+      c.beginPath();c.rect(0,0,lado,150);c.clip()
+      c.drawImage(captura,dx,dy,w*escala,h*escala)
+      c.drawImage(s.img,x-s.tip[0],y-s.tip[1])
+      c.restore()
+    }
+    c.fillStyle='#10191c';c.fillRect(lado-1,0,2,150)
+  }
+}
+mapa.onclick=e=>{
+  const r=mapa.getBoundingClientRect()
+  ponto=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]
+  desenhar()
+}
+modo.onchange=tamanho.onchange=desenhar
+window.addEventListener('resize',desenhar)
+desenhar()
+el('arquivo').onchange=e=>carregar(e.target.files[0])
+window.addEventListener('paste',e=>{
+  const file=Array.from(e.clipboardData.files).find(f=>f.type.startsWith('image/'))
+  if(file&&campo.hidden){
+    el('arquivo').value=''
+    carregar(file)
+  }
+})
+async function carregar(file){
+  inicio.disabled=true
+  captura=null
+  el("comparacao").hidden=true
+  if(url) URL.revokeObjectURL(url)
+  if(!file)return
+  const fundo=new Image()
+  fundo.src=url=URL.createObjectURL(file)
+  try{
+    await Promise.all([fundo,...imagens.map(s=>s.img)].map(i=>i.decode()))
+    if(fundo.src!==url)return
+    campo.style.backgroundImage='url('+url+')'
+    captura=fundo
+    ponto=[.5,.5]
+    el('comparacao').hidden=false
+    desenhar()
+    inicio.disabled=false
+    aviso.textContent='Cada versão aparece uma vez por quadrante e por aparência selecionada. A ordem é aleatória.'
+  }catch{aviso.textContent='Falha ao abrir a imagem ou as setas.'}
+}
+function embaralhar(a){
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1))
+    ;[a[i],a[j]]=[a[j],a[i]]
+  }
+  return a
+}
+inicio.onclick=()=>{
+  if(innerWidth<500||innerHeight<500){aviso.textContent='Amplie a janela para pelo menos 500 × 500.';return}
+  const locais=new Map()
+  fila=embaralhar(selecionadas().flatMap(s=>[1,2,3,4].map(q=>{
+    const chave=s.edition+'-'+s.style+'-'+q
+    if(!locais.has(chave)){
+      const pos=(d,lado)=>Math.round(d*(.25+.5*lado+(Math.random()-.5)*.22))
+      locais.set(chave,{x:pos(innerWidth,(q-1)%2),y:pos(innerHeight,Number(q>2))})
+    }
+    return {...s,q,...locais.get(chave)}
+  })))
+  tempos=[]
+  inicio.blur()
+  campo.hidden=false
+  proxima()
+}
+function proxima(){
+  pronto=false
+  campo.querySelector('img')?.remove()
+  if(!fila.length){campo.hidden=true;resumo();return}
+  atual=fila.pop()
+  el('fixa').hidden=false
+  timer=setTimeout(()=>{
+    el('fixa').hidden=true
+    const {img,tip,x,y}=atual
+    img.style.left=(x-tip[0])+'px'
+    img.style.top=(y-tip[1])+'px'
+    campo.append(img)
+    t0=performance.now()
+    pronto=true
+    timer=setTimeout(()=>responder(0),3000)
+  },600)
+}
+function responder(tecla){
+  clearTimeout(timer)
+  const ms=Math.round(performance.now()-t0)
+  if(ms>=3000)tecla=0
+  const {edition,version,style,size,q,x,y}=atual
+  tempos.push({edition,version,style,size,q,x,y,tecla,ms:tecla?ms:3000,acerto:Number(tecla===q),
+    largura:innerWidth,altura:innerHeight,dpr:devicePixelRatio})
+  proxima()
+}
+function cancelar(){
+  if(campo.hidden)return
+  clearTimeout(timer)
+  campo.hidden=true
+  pronto=false
+  aviso.textContent='Rodada cancelada. Resultados anteriores preservados.'
+}
+window.onblur=window.onresize=cancelar
+window.onkeydown=e=>{
+  if(campo.hidden||e.repeat)return
+  if(e.key==='Escape')cancelar()
+  else if(pronto&&/^[1-4]$/.test(e.key))responder(Number(e.key))
+}
+function resumo(){
+  aviso.textContent='Última rodada · '+tempos[0].size+' px CSS · mediana apenas dos acertos'
+  let html='<table><tr><th>Edição</th><th>Contorno</th><th>Original</th><th>Proposta</th></tr>'
+  for(const [id,nome] of Object.entries(nomes))for(const style of ['normal','branco']){
+    const grupo=tempos.filter(r=>r.edition===id&&r.style===style)
+    if(!grupo.length)continue
+    html+='<tr><td>'+nome+'</td><td>'+(style==='normal'?'Sem':'Branco')+'</td>'
+    for(const version of ['original','proposta']){
+      const a=grupo.filter(r=>r.version===version&&r.acerto).map(r=>r.ms).sort((a,b)=>a-b)
+      const n=a.length
+      const med=n?Math.round((a[Math.floor((n-1)/2)]+a[Math.floor(n/2)])/2)+' ms':'—'
+      html+='<td>'+n+'/4 · '+med+'</td>'
+    }
+    html+='</tr>'
+  }
+  if(csv)URL.revokeObjectURL(csv)
+  const linhas=[Object.keys(tempos[0]),...tempos.map(r=>Object.values(r))]
+  csv=URL.createObjectURL(new Blob([linhas.map(l=>l.join(',')).join('\n')],{type:'text/csv'}))
+  el('resultado').innerHTML=html+'</table><p><a download="busca-'+Date.now()+'.csv" href="'+csv+'">Salvar rodada em CSV</a></p>'
+  aviso.scrollIntoView({block:'center'})
+}
+</script>
+</html>

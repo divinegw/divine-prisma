@@ -1,0 +1,212 @@
+{
+  "seta/gw2-seta-lotus-ancestral-32.png": {
+    "size": 32,
+    "hotspot": [
+      2,
+      2
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-48.png": {
+    "size": 48,
+    "hotspot": [
+      3,
+      3
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-64.png": {
+    "size": 64,
+    "hotspot": [
+      4,
+      3
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-96.png": {
+    "size": 96,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-128.png": {
+    "size": 128,
+    "hotspot": [
+      7,
+      7
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      7,
+      7
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      9,
+      9
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      14,
+      14
+    ]
+  },
+  "seta/gw2-seta-lotus-ancestral-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      19,
+      18
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-32.png": {
+    "size": 32,
+    "hotspot": [
+      3,
+      2
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-48.png": {
+    "size": 48,
+    "hotspot": [
+      4,
+      3
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-64.png": {
+    "size": 64,
+    "hotspot": [
+      6,
+      5
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-96.png": {
+    "size": 96,
+    "hotspot": [
+      9,
+      7
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-128.png": {
+    "size": 128,
+    "hotspot": [
+      12,
+      9
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      6,
+      5
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      8,
+      8
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      11,
+      10
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      17,
+      15
+    ]
+  },
+  "martelo/gw2-martelo-lotus-ancestral-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      22,
+      20
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-32.png": {
+    "size": 32,
+    "hotspot": [
+      16,
+      17
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-48.png": {
+    "size": 48,
+    "hotspot": [
+      24,
+      25
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-64.png": {
+    "size": 64,
+    "hotspot": [
+      32,
+      33
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-96.png": {
+    "size": 96,
+    "hotspot": [
+      48,
+      50
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-128.png": {
+    "size": 128,
+    "hotspot": [
+      64,
+      66
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      16,
+      16
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      24,
+      25
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      32,
+      33
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      48,
+      49
+    ]
+  },
+  "reviver/gw2-reviver-lotus-ancestral-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      64,
+      66
+    ]
+  }
+}

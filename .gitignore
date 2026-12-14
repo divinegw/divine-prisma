@@ -3,6 +3,10 @@ pack/
 arquivo/
 __pycache__/
 *.pyc
-# scripts locais (caminho do jogo / versão 1)
+# Configurações locais e arquivos de trabalho
 scripts/gw2_cursors_apply.py
-scripts/gw2_cursors_v1_setas.py
+.venv/
+*.tmp
+*.backup-*
+Thumbs.db
+.DS_Store

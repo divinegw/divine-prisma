@@ -1,10 +1,9 @@
 Divine Prisma: prismatic cursors for Guild Wars 2
 ===============================================
 
-An original cursor pack by the DIVINE guild, drawn in a prismatic, metallic
-style like the game's own cursors. 21 drawings in 7 colours, each in a plain
-and a glow version, in 5 sizes.
-Preview of every colour: previa-todas-as-cores.png
+Original cursors by the DIVINE guild. Each edition has 20 designs in seven
+colours, with Normal and White outline variants at 32, 48, 64, 96 and 128 px.
+Find the edition previews at the top of the kit or inside _arquivos\previas.
 
 Some file names are in Portuguese: "Instalar" = install, "Desinstalar" =
 uninstall, "previa" = preview, "brilho" = glow, "manual (sem script)" =
@@ -12,18 +11,21 @@ manual (no script). On a non-Portuguese Windows the installer window is in
 English.
 
 
-INSTALL IN 3 STEPS
-------------------
-1. You need Nexus (raidcore.gg/Nexus) and the "Custom Cursors" addon
-   (in game: Ctrl+O > Addons > Library > Custom Cursors > Install).
-2. Extract the whole ZIP (right-click > Extract All) and close the game.
-3. Double-click "Instalar.bat". In the window, pick a colour and a size and
-   click Install.
+WINDOWS INSTALLATION
+--------------------
+1. Install Nexus (https://raidcore.gg/Nexus). In game, open Ctrl+O >
+   Addons > Library > Custom Cursors > Install. Close the game.
+2. Right-click the ZIP and select Extract All. Use a new folder.
+   Keep Instalar.bat next to the _arquivos folder.
+3. Run Instalar.bat. Check the game folder. If needed, click Browse
+   and select the folder containing Gw2-64.exe.
+4. Choose an edition, colour, appearance and size. Compare 48 px and
+   64 px on both backgrounds. Click Install cursors.
+5. Wait for confirmation and launch the game. To change your selection,
+   close the game and repeat steps 3 and 4.
 
-The window finds the game folder by itself and shows whether Nexus and
-Custom Cursors are there. To switch colour or size, open Instalar.bat again.
-You don't need to start the game first: if the addon has no settings yet,
-the installer creates them.
+If installation fails, open the details panel. The installer backs up
+an existing settings.json before updating it.
 
 
 WHICH SIZE?
@@ -33,10 +35,9 @@ WHICH SIZE?
 actual size.
 
 The game has three "Cursor contrast" modes (Options > General >
-Accessibility): Off, Low and High. Each mode uses different cursors (no halo,
-halo, ring). The installer replaces all three and adjusts the size so the
-cursor looks the same on screen in any mode.
-In High mode only the default arrow is replaced for now (see NOTES).
+Accessibility): Off, Low and High. Your appearance and size apply to all
+recognised cursors across these modes. In High mode only the default arrow
+is mapped (see NOTES).
 
 
 WHAT THE INSTALLER CHANGES
@@ -50,7 +51,7 @@ WHAT THE INSTALLER CHANGES
 - It backs up settings.json before changing it
   (settings.json.backup-divine-prisma-...).
 
-The game doesn't use some of the drawings: double arrow, hammer, rotate,
+The game doesn't use some of the drawings: hammer, rotate,
 target, area target and pointing hand. They go into the pack folder as
 extras; to use one, pick it in the Custom Cursors menu in game.
 There is no hammer cursor in the game. Salvage kits (infinite ones too) use
@@ -60,9 +61,9 @@ replaces that one.
 
 UNINSTALL
 ---------
-Open Instalar.bat and click Uninstall, or double-click "Desinstalar.bat".
-The Divine Prisma cursors go back to the game default and the pack folder is
-deleted. Other cursors don't change.
+Open Instalar.bat and click Uninstall to restore the game cursors. The window
+lets you keep or delete the edition folders. Desinstalar.bat runs the
+command-line uninstaller.
 
 
 WHERE THINGS ARE
@@ -72,10 +73,16 @@ that folder differs from PC to PC. For example: C:\Program Files\Guild Wars 2,
 D:\Games\Guild Wars 2, or on Steam ...\steamapps\common\Guild Wars 2.
 
   <game folder>\addons\CustomCursors\settings.json         settings
-  <game folder>\addons\CustomCursors\cursors\divine-prisma\  this pack
+  <game folder>\addons\CustomCursors\cursors\divine-prisma\  Classic
+  <game folder>\addons\CustomCursors\cursors\divine-prisma-magia-espectral\  Spectral Magic
+  <game folder>\addons\CustomCursors\cursors\divine-prisma-bronze-esmaltado\  Enamelled Bronze
+  <game folder>\addons\CustomCursors\cursors\divine-prisma-orquidea\  Orchid
+  <game folder>\addons\CustomCursors\cursors\divine-prisma-celestial\  Celestial
+  <game folder>\addons\CustomCursors\cursors\divine-prisma-eclipse-celestial\  Celestial Eclipse
+  <game folder>\addons\CustomCursors\cursors\divine-prisma-lotus-ancestral\  Ancestral Lotus
 
-The pack used to be called gw2-facetado. If that old folder is there, the
-installer replaces it with the new one and fixes settings.json by itself.
+Installing Classic updates compatible file paths from the old gw2-facetado
+edition to the current one.
 
 If the window can't find the game folder, click "Browse...". Not sure where
 it is? Right-click the Guild Wars 2 shortcut > "Open file location". On
@@ -90,6 +97,12 @@ IS IT SAFE?
   touch:
     addons\CustomCursors\settings.json   (backed up)
     addons\CustomCursors\cursors\divine-prisma\
+    addons\CustomCursors\cursors\divine-prisma-magia-espectral\
+    addons\CustomCursors\cursors\divine-prisma-bronze-esmaltado\
+    addons\CustomCursors\cursors\divine-prisma-orquidea\
+    addons\CustomCursors\cursors\divine-prisma-celestial\
+    addons\CustomCursors\cursors\divine-prisma-eclipse-celestial\
+    addons\CustomCursors\cursors\divine-prisma-lotus-ancestral\
 - The .bat uses "-ExecutionPolicy Bypass" because Windows blocks scripts
   downloaded from the internet. It only applies to this script, this once.
 - Compare the ZIP's SHA-256 with the one on the download page:
@@ -98,13 +111,15 @@ IS IT SAFE?
 
 NO SCRIPT (MANUAL INSTALL)
 --------------------------
-1. Copy _arquivos\divine-prisma into <game folder>\addons\CustomCursors\cursors\
-2. Copy _arquivos\manual (sem script)\<Colour>\<size> px\settings.json into
+1. Copy the chosen edition's folder from _arquivos into
+   <game folder>\addons\CustomCursors\cursors\
+2. Select the edition, appearance, colour and size under
+   _arquivos\manual (sem script), then copy settings.json into
    <game folder>\addons\CustomCursors\
    WARNING: this replaces the whole settings.json. If you already had
    cursors set up in the addon, keep a copy of yours first.
 You can also pick each cursor in the Custom Cursors menu in game. The click
-point of every file is in _arquivos\divine-prisma\hotspots.json.
+point of every file is in the edition's hotspots.json under _arquivos.
 
 
 NOTES

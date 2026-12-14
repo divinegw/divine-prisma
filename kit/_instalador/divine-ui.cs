@@ -1,12 +1,11 @@
-// Controles desenhados à mão para a janela do instalador, nas cores do Codex DIVINE
-// (tema escuro do site da guilda: marinho, ouro e prata).
-// Hand-drawn controls for the installer window, in the Codex DIVINE dark palette.
+// Controles nativos usados pela janela do instalador da Divine Prisma.
 // C# 5: é o que o PowerShell 5.1 compila (sem ?., sem $"", sem inicializador de propriedade).
 using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Drawing.Text;
+using System.IO;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
@@ -14,23 +13,27 @@ namespace Divine
 {
     public static class Pal
     {
-        public static readonly Color Bg       = ColorTranslator.FromHtml("#0a0c11"); // --ink-950
-        public static readonly Color Surface  = ColorTranslator.FromHtml("#121620"); // --ink-850
-        public static readonly Color Surface2 = ColorTranslator.FromHtml("#191e2a"); // --ink-800
-        public static readonly Color Line     = ColorTranslator.FromHtml("#242a38"); // --ink-750
-        public static readonly Color LineStrong = ColorTranslator.FromHtml("#303646"); // --ink-700
-        public static readonly Color Text     = ColorTranslator.FromHtml("#e4e6ec"); // --ink-75
-        public static readonly Color Soft     = ColorTranslator.FromHtml("#c9ccd1"); // --silver-300
-        public static readonly Color Mute     = ColorTranslator.FromHtml("#9a9fa6"); // --silver-500
-        public static readonly Color Gold     = ColorTranslator.FromHtml("#e2b254"); // --gold-400 (ação)
-        public static readonly Color GoldText = ColorTranslator.FromHtml("#eec066"); // --gold-300
-        public static readonly Color GoldDeep = ColorTranslator.FromHtml("#ba8d30"); // --gold-500
-        public static readonly Color OnGold   = ColorTranslator.FromHtml("#040508"); // --ink-1000
-        public static readonly Color Navy900  = ColorTranslator.FromHtml("#0f1c48");
-        public static readonly Color Navy800  = ColorTranslator.FromHtml("#16255c");
-        public static readonly Color Navy600  = ColorTranslator.FromHtml("#2f479b");
-        public static readonly Color Success  = ColorTranslator.FromHtml("#43b369"); // --green-300
-        public static readonly Color Danger   = ColorTranslator.FromHtml("#ff6767"); // --red-300
+        public static readonly Color Bg         = ColorTranslator.FromHtml("#10151D");
+        public static readonly Color Surface    = ColorTranslator.FromHtml("#171F2A");
+        public static readonly Color Surface2   = ColorTranslator.FromHtml("#202B3A");
+        public static readonly Color Line       = ColorTranslator.FromHtml("#293646");
+        public static readonly Color LineStrong = ColorTranslator.FromHtml("#3A4A5E");
+        public static readonly Color Text       = ColorTranslator.FromHtml("#F2F4F8");
+        public static readonly Color Soft       = ColorTranslator.FromHtml("#CBD5E2");
+        public static readonly Color Mute       = ColorTranslator.FromHtml("#A6B6C8");
+        public static readonly Color Gold       = ColorTranslator.FromHtml("#EDC477");
+        public static readonly Color GoldText   = ColorTranslator.FromHtml("#FFE0A0");
+        public static readonly Color GoldDeep   = ColorTranslator.FromHtml("#C9A05C");
+        public static readonly Color OnGold     = ColorTranslator.FromHtml("#1D160E");
+        public static readonly Color Success    = ColorTranslator.FromHtml("#79CEA8");
+        public static readonly Color Danger     = ColorTranslator.FromHtml("#FF9498");
+        public static readonly Color PreviewDarkStart = ColorTranslator.FromHtml("#2A3C52");
+        public static readonly Color PreviewDarkEnd   = ColorTranslator.FromHtml("#172332");
+        public static readonly Color PreviewDarkLine  = ColorTranslator.FromHtml("#36485D");
+        public static readonly Color PreviewLightStart = ColorTranslator.FromHtml("#DFE6E7");
+        public static readonly Color PreviewLightEnd   = ColorTranslator.FromHtml("#BBCBD4");
+        public static readonly Color PreviewLightLine  = ColorTranslator.FromHtml("#CBD7DB");
+        public static readonly Color PreviewLightText  = ColorTranslator.FromHtml("#34475B");
 
         public static Color Mix(Color a, Color b, double t)
         {
@@ -59,11 +62,38 @@ namespace Divine
             g.SmoothingMode = SmoothingMode.AntiAlias;
             g.PixelOffsetMode = PixelOffsetMode.HighQuality;
             g.InterpolationMode = InterpolationMode.HighQualityBicubic;
-            g.TextRenderingHint = TextRenderingHint.AntiAliasGridFit;
+            g.TextRenderingHint = TextRenderingHint.AntiAlias;
+        }
+
+        public static void DrawText(Graphics g, string text, Font font, RectangleF box, Color colour,
+                                    StringAlignment alignment, bool wrap = false)
+        {
+            using (var brush = new SolidBrush(colour))
+            using (var format = new StringFormat(StringFormat.GenericTypographic))
+            {
+                format.Alignment = alignment;
+                format.LineAlignment = StringAlignment.Center;
+                if (!wrap) format.FormatFlags |= StringFormatFlags.NoWrap;
+                format.FormatFlags |= StringFormatFlags.LineLimit;
+                format.Trimming = StringTrimming.EllipsisCharacter;
+                g.DrawString(text, font, brush, box, format);
+            }
         }
 
         [DllImport("dwmapi.dll")]
         static extern int DwmSetWindowAttribute(IntPtr hwnd, int attr, ref int value, int size);
+        [DllImport("user32.dll")]
+        static extern bool DestroyIcon(IntPtr handle);
+
+        public static Icon MakeIcon(Image artwork)
+        {
+            using (var thumbnail = new Bitmap(artwork, 32, 32))
+            {
+                IntPtr handle = thumbnail.GetHicon();
+                try { return (Icon)Icon.FromHandle(handle).Clone(); }
+                finally { DestroyIcon(handle); }
+            }
+        }
 
         // Barra de título escura (Windows 10 20H1+) e na cor do fundo (Windows 11). Falha calada nos antigos.
         public static void DarkTitleBar(IntPtr hwnd, Color caption)
@@ -81,7 +111,124 @@ namespace Divine
         }
     }
 
+    public sealed class InstallerFonts : IDisposable
+    {
+        const uint Private = 0x10;
+        readonly PrivateFontCollection fonts = new PrivateFontCollection();
+        readonly List<string> registrations = new List<string>();
+
+        [DllImport("gdi32.dll", CharSet = CharSet.Unicode)]
+        static extern int AddFontResourceEx(string file, uint flags, IntPtr reserved);
+        [DllImport("gdi32.dll", CharSet = CharSet.Unicode)]
+        static extern bool RemoveFontResourceEx(string file, uint flags, IntPtr reserved);
+
+        public InstallerFonts(string folder)
+        {
+            foreach (string filename in new[] { "MonaSans-Regular.ttf", "MonaSans-SemiBold.ttf", "MonaSans-Bold.ttf" })
+            {
+                string file = Path.Combine(folder, filename);
+                if (!File.Exists(file)) continue;
+                fonts.AddFontFile(file);
+                if (AddFontResourceEx(file, Private, IntPtr.Zero) > 0) registrations.Add(file);
+            }
+        }
+
+        public Font Create(float px, int weight)
+        {
+            string name = weight == 600 ? "Mona Sans SemiBold" : "Mona Sans";
+            FontStyle style = weight == 700 ? FontStyle.Bold : FontStyle.Regular;
+            foreach (FontFamily family in fonts.Families)
+                if (string.Equals(family.Name, name, StringComparison.OrdinalIgnoreCase) && family.IsStyleAvailable(style))
+                    return new Font(family, px, style, GraphicsUnit.Pixel);
+            return new Font("Segoe UI", px, weight == 400 ? FontStyle.Regular : FontStyle.Bold, GraphicsUnit.Pixel);
+        }
+
+        public void Dispose()
+        {
+            fonts.Dispose();
+            foreach (string file in registrations) RemoveFontResourceEx(file, Private, IntPtr.Zero);
+            registrations.Clear();
+        }
+    }
+
     public enum Kind { Primary, Secondary, Ghost, Option }
+
+    public class DvLabel : Control
+    {
+        public bool Wrap;
+
+        public DvLabel()
+        {
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint |
+                     ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
+            AccessibleRole = AccessibleRole.StaticText;
+            TabStop = false;
+        }
+
+        protected override void OnTextChanged(EventArgs e)
+        {
+            AccessibleName = Text;
+            Invalidate();
+            base.OnTextChanged(e);
+        }
+
+        public int HeightForWidth()
+        {
+            using (Graphics g = CreateGraphics())
+            {
+                Gfx.Smooth(g);
+                using (var format = new StringFormat(StringFormat.GenericTypographic))
+                    return (int)Math.Ceiling(g.MeasureString(Text, Font, Math.Max(1, Width), format).Height) + 4;
+            }
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            var g = e.Graphics;
+            g.Clear(BackColor);
+            Gfx.Smooth(g);
+            Gfx.DrawText(g, Text, Font, ClientRectangle, ForeColor, StringAlignment.Near, Wrap);
+        }
+    }
+
+    // Mantém o editor nativo e a navegação por teclado, com antialias sem subpixels de cor.
+    public class DvTextBox : TextBox
+    {
+        const uint AntiAliasedQuality = 4;
+        const int SetFontMessage = 0x0030;
+        IntPtr nativeFont;
+
+        [DllImport("gdi32.dll", CharSet = CharSet.Unicode)]
+        static extern IntPtr CreateFont(int height, int width, int escapement, int orientation, int weight,
+                                       uint italic, uint underline, uint strikeout, uint charset, uint outputPrecision,
+                                       uint clippingPrecision, uint quality, uint pitchAndFamily, string family);
+        [DllImport("gdi32.dll")]
+        static extern bool DeleteObject(IntPtr handle);
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+        static extern IntPtr SendMessage(IntPtr handle, int message, IntPtr value, IntPtr redraw);
+
+        void ApplyFont()
+        {
+            if (!IsHandleCreated) return;
+            int height;
+            using (var g = CreateGraphics()) height = -(int)Math.Round(Font.SizeInPoints * g.DpiY / 72f);
+            IntPtr next = CreateFont(height, 0, 0, 0, Font.Bold ? 700 : 400, Font.Italic ? 1u : 0u,
+                                     0, 0, Font.GdiCharSet, 0, 0, AntiAliasedQuality, 0, Font.Name);
+            if (next == IntPtr.Zero) return;
+            SendMessage(Handle, SetFontMessage, next, new IntPtr(1));
+            if (nativeFont != IntPtr.Zero) DeleteObject(nativeFont);
+            nativeFont = next;
+        }
+
+        protected override void OnHandleCreated(EventArgs e) { base.OnHandleCreated(e); ApplyFont(); }
+        protected override void OnFontChanged(EventArgs e) { base.OnFontChanged(e); ApplyFont(); }
+        protected override void OnHandleDestroyed(EventArgs e)
+        {
+            base.OnHandleDestroyed(e);
+            if (nativeFont != IntPtr.Zero) DeleteObject(nativeFont);
+            nativeFont = IntPtr.Zero;
+        }
+    }
 
     // Botão arredondado. Kind=Option vira botão de opção (grupo = mesmo Parent + mesmo Group).
     public class DvButton : Control
@@ -90,6 +237,7 @@ namespace Divine
         public Kind Kind;
         public string Group;
         public Image Picture;
+        public Color Swatch;
         public int Radius;
 
         public event EventHandler CheckedChanged;
@@ -98,8 +246,7 @@ namespace Divine
         {
             SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer |
                      ControlStyles.ResizeRedraw | ControlStyles.Selectable, true);
-            Cursor = Cursors.Hand;
-            Radius = 10;
+            Radius = 9;
             TabStop = true;
             ForeColor = Pal.Text;
         }
@@ -126,18 +273,58 @@ namespace Divine
         protected override void OnMouseLeave(EventArgs e) { hover = false; down = false; Invalidate(); base.OnMouseLeave(e); }
         protected override void OnMouseDown(MouseEventArgs e) { if (e.Button == MouseButtons.Left) { down = true; Focus(); Invalidate(); } base.OnMouseDown(e); }
         protected override void OnMouseUp(MouseEventArgs e) { down = false; Invalidate(); base.OnMouseUp(e); }
-        protected override void OnEnabledChanged(EventArgs e) { Cursor = Enabled ? Cursors.Hand : Cursors.Default; Invalidate(); base.OnEnabledChanged(e); }
+        protected override void OnEnabledChanged(EventArgs e) { Invalidate(); base.OnEnabledChanged(e); }
         protected override void OnGotFocus(EventArgs e) { Invalidate(); base.OnGotFocus(e); }
         protected override void OnLostFocus(EventArgs e) { Invalidate(); base.OnLostFocus(e); }
         protected override void OnTextChanged(EventArgs e) { Invalidate(); base.OnTextChanged(e); }
 
         protected override void OnClick(EventArgs e)
         {
+            if (!Enabled) return;
             if (Kind == Kind.Option) Checked = true;
             base.OnClick(e);
         }
 
-        protected override bool IsInputKey(Keys k) { return k == Keys.Enter || k == Keys.Space || base.IsInputKey(k); }
+        protected override AccessibleObject CreateAccessibilityInstance() { return new ButtonAccess(this); }
+        class ButtonAccess : ControlAccessibleObject
+        {
+            readonly DvButton button;
+            public ButtonAccess(DvButton owner) : base(owner) { button = owner; }
+            public override AccessibleRole Role { get { return button.Kind == Kind.Option ? AccessibleRole.RadioButton : AccessibleRole.PushButton; } }
+            public override AccessibleStates State { get { return base.State | (button.Checked ? AccessibleStates.Checked : AccessibleStates.None); } }
+            public override void DoDefaultAction() { button.OnClick(EventArgs.Empty); }
+        }
+
+        protected override bool IsInputKey(Keys k)
+        {
+            Keys key = k & Keys.KeyCode;
+            return key == Keys.Enter || key == Keys.Space || (Kind == Kind.Option &&
+                (key == Keys.Left || key == Keys.Right || key == Keys.Up || key == Keys.Down)) || base.IsInputKey(k);
+        }
+
+        protected override void OnKeyDown(KeyEventArgs e)
+        {
+            if (Kind == Kind.Option && Parent != null &&
+                (e.KeyCode == Keys.Left || e.KeyCode == Keys.Right || e.KeyCode == Keys.Up || e.KeyCode == Keys.Down))
+            {
+                var choices = new List<DvButton>();
+                foreach (Control control in Parent.Controls)
+                {
+                    var option = control as DvButton;
+                    if (option != null && option.Kind == Kind.Option && option.Group == Group && option.Enabled && option.Visible)
+                        choices.Add(option);
+                }
+                if (choices.Count > 1)
+                {
+                    int step = e.KeyCode == Keys.Left || e.KeyCode == Keys.Up ? -1 : 1;
+                    DvButton next = choices[(choices.IndexOf(this) + choices.Count + step) % choices.Count];
+                    next.Checked = true;
+                    next.Focus();
+                    e.Handled = true;
+                }
+            }
+            base.OnKeyDown(e);
+        }
         protected override void OnKeyUp(KeyEventArgs e)
         {
             if (e.KeyCode == Keys.Enter || e.KeyCode == Keys.Space) OnClick(EventArgs.Empty);
@@ -166,7 +353,7 @@ namespace Divine
             }
             else if (Kind == Kind.Option && isChecked)
             {
-                fill = Pal.Mix(Pal.Surface, Pal.Gold, 0.13); border = Pal.Gold; text = Pal.GoldText; bw = 1.5f;
+                fill = Pal.Mix(Pal.Surface, Pal.Gold, 0.11); border = Pal.Gold; text = Pal.GoldText; bw = 1.25f;
             }
             else
             {
@@ -185,23 +372,30 @@ namespace Divine
                 using (var p = Gfx.Round(new RectangleF(3, 3, Width - 7, Height - 7), Math.Max(Radius - 3, 2)))
                 using (var pen = new Pen(Pal.GoldText, 2f)) g.DrawPath(pen, p);
 
-            var flags = TextFormatFlags.HorizontalCenter | TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis;
-            if (Picture != null)
+            if (!Swatch.IsEmpty)
             {
-                int textH = Font.Height + 8;
-                int area = Height - textH - 6;
-                float s = Math.Min((float)area / Picture.Height, (float)(Width - 12) / Picture.Width);
-                s = Math.Min(s, 1f);
-                float w = Picture.Width * s, h = Picture.Height * s;
-                if (!Enabled) { /* imagens sem estado desativado aqui */ }
-                g.DrawImage(Picture, (Width - w) / 2, 6 + (area - h) / 2, w, h);
-                TextRenderer.DrawText(g, Text, Font, new Rectangle(0, Height - textH - 2, Width, textH), text, fill,
-                                      flags | TextFormatFlags.VerticalCenter);
+                const int diameter = 16;
+                float cx = (Width - diameter) / 2f;
+                using (var b = new SolidBrush(Swatch)) g.FillEllipse(b, cx, 9, diameter, diameter);
+                using (var p = new Pen(Pal.Alpha(Pal.Text, 74))) g.DrawEllipse(p, cx, 9, diameter, diameter);
+                Gfx.DrawText(g, Text, Font, new RectangleF(2, 27, Width - 4, Height - 27), text, StringAlignment.Center);
+            }
+            else if (Picture != null)
+            {
+                int side = Math.Min(38, Height - 14);
+                g.DrawImage(Picture, 10, (Height - side) / 2, side, side);
+                Gfx.DrawText(g, Text, Font, new RectangleF(side + 14, 0, Width - side - 20, Height), text, StringAlignment.Near);
             }
             else
             {
-                TextRenderer.DrawText(g, Text, Font, ClientRectangle, text, fill, flags | TextFormatFlags.VerticalCenter);
+                Gfx.DrawText(g, Text, Font, new RectangleF(4, 0, Width - 8, Height), text, StringAlignment.Center);
             }
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && Picture != null) { Picture.Dispose(); Picture = null; }
+            base.Dispose(disposing);
         }
     }
 
@@ -215,7 +409,7 @@ namespace Divine
         {
             SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer |
                      ControlStyles.ResizeRedraw | ControlStyles.Selectable, true);
-            Cursor = Cursors.Hand; TabStop = true; ForeColor = Pal.Soft;
+            TabStop = true; ForeColor = Pal.Soft;
         }
 
         public bool Checked
@@ -232,14 +426,24 @@ namespace Divine
         protected override bool IsInputKey(Keys k) { return k == Keys.Space || base.IsInputKey(k); }
         protected override void OnKeyUp(KeyEventArgs e) { if (e.KeyCode == Keys.Space) OnClick(EventArgs.Empty); base.OnKeyUp(e); }
 
+        protected override AccessibleObject CreateAccessibilityInstance() { return new ToggleAccess(this); }
+        class ToggleAccess : ControlAccessibleObject
+        {
+            readonly DvToggle toggle;
+            public ToggleAccess(DvToggle owner) : base(owner) { toggle = owner; }
+            public override AccessibleRole Role { get { return AccessibleRole.CheckButton; } }
+            public override AccessibleStates State { get { return base.State | (toggle.Checked ? AccessibleStates.Checked : AccessibleStates.None); } }
+            public override void DoDefaultAction() { if (toggle.Enabled) toggle.OnClick(EventArgs.Empty); }
+        }
+
         protected override void OnPaint(PaintEventArgs e)
         {
             var g = e.Graphics;
             var bg = Parent != null ? Parent.BackColor : Pal.Bg;
             g.Clear(bg);
             Gfx.Smooth(g);
-            const int tw = 40, th = 22;
-            int ty = 4;
+            const int tw = 36, th = 20;
+            int ty = (Height - th) / 2;
             var track = new RectangleF(1, ty, tw, th);
             using (var p = Gfx.Round(track, th / 2f))
             {
@@ -252,8 +456,7 @@ namespace Divine
             if (Focused && ShowFocusCues)
                 using (var p = Gfx.Round(new RectangleF(-1, ty - 2, tw + 4, th + 4), (th + 4) / 2f))
                 using (var pen = new Pen(Pal.GoldText, 2f)) g.DrawPath(pen, p);
-            TextRenderer.DrawText(g, Text, Font, new Rectangle(tw + 12, 0, Width - tw - 12, Height), ForeColor, bg,
-                                  TextFormatFlags.WordBreak | TextFormatFlags.NoPrefix | TextFormatFlags.Top);
+            Gfx.DrawText(g, Text, Font, new RectangleF(tw + 12, 0, Width - tw - 12, Height), ForeColor, StringAlignment.Near);
         }
     }
 
@@ -280,32 +483,6 @@ namespace Divine
         }
     }
 
-    // Imagem com cantos arredondados e borda (prévia).
-    public class DvImage : Control
-    {
-        Image img;
-        public DvImage()
-        {
-            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
-        }
-        public Image Image
-        {
-            get { return img; }
-            set { var old = img; img = value; Invalidate(); if (old != null && old != value) old.Dispose(); }
-        }
-        protected override void OnPaint(PaintEventArgs e)
-        {
-            var g = e.Graphics;
-            g.Clear(Parent != null ? Parent.BackColor : Pal.Bg);
-            Gfx.Smooth(g);
-            using (var p = Gfx.Round(new RectangleF(0.5f, 0.5f, Width - 1.5f, Height - 1.5f), 10))
-            {
-                if (img != null) { g.SetClip(p); g.DrawImage(img, 0, 0, Width, Height); g.ResetClip(); }
-                using (var pen = new Pen(Pal.Line, 1f)) g.DrawPath(pen, p);
-            }
-        }
-    }
-
     // Linha de estado: ponto colorido + texto, um depois do outro.
     public class DvStatus : Control
     {
@@ -314,9 +491,15 @@ namespace Divine
         {
             SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
             ForeColor = Pal.Soft;
+            AccessibleRole = AccessibleRole.StatusBar;
         }
-        public void Clear() { items.Clear(); Invalidate(); }
-        public void Add(string text, Color dot) { items.Add(new KeyValuePair<string, Color>(text, dot)); Invalidate(); }
+        public void Clear() { items.Clear(); AccessibleName = ""; Invalidate(); }
+        public void Add(string text, Color dot)
+        {
+            items.Add(new KeyValuePair<string, Color>(text, dot));
+            AccessibleName = string.IsNullOrEmpty(AccessibleName) ? text : AccessibleName + ". " + text;
+            Invalidate();
+        }
         protected override void OnPaint(PaintEventArgs e)
         {
             var g = e.Graphics;
@@ -327,128 +510,108 @@ namespace Divine
             int lh = Font.Height + 4;
             foreach (var it in items)
             {
-                var sz = TextRenderer.MeasureText(g, it.Key, Font, new Size(int.MaxValue, lh), TextFormatFlags.NoPadding);
-                if (x > 2 && x + 16 + sz.Width > Width) { x = 2; y += lh; }
+                int width = (int)Math.Ceiling(g.MeasureString(it.Key, Font, int.MaxValue, StringFormat.GenericTypographic).Width);
+                if (x > 2 && x + 14 + width > Width) { x = 2; y += lh; }
                 using (var b = new SolidBrush(it.Value)) g.FillEllipse(b, x, y + (lh - 8) / 2f, 8, 8);
-                TextRenderer.DrawText(g, it.Key, Font, new Point(x + 14, y + 2), ForeColor, bg, TextFormatFlags.NoPadding);
-                x += 14 + sz.Width + 20;
+                Gfx.DrawText(g, it.Key, Font, new RectangleF(x + 14, y, Width - x - 14, lh), ForeColor, StringAlignment.Near);
+                x += 14 + width + 20;
             }
         }
     }
 
-    // Faixa do topo: céu marinho com estrelas (o anel da logo), emblema, nome e o cursor escolhido com brilho.
-    public class DvHeader : Panel
+    public class DvPreview : Control
     {
-        public Image Emblem, Showcase;
-        public string Title, Subtitle, Note;
-        public Font TitleFont, SubFont, NoteFont;
-        Color glow;
+        Image main;
+        Image[] details = new Image[0];
+        string[] labels = new string[0];
 
-        public DvHeader()
+        public string DarkLabel = "Fundo escuro";
+        public string LightLabel = "Fundo claro";
+
+        public DvPreview()
         {
-            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
-            glow = Pal.Gold;
-            BackColor = Pal.Bg;
+            SetStyle(ControlStyles.UserPaint | ControlStyles.AllPaintingInWmPaint |
+                     ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
+            AccessibleRole = AccessibleRole.Graphic;
+            TabStop = false;
         }
 
-        public Color Glow { get { return glow; } set { glow = value; Invalidate(); } }
-        public void SetShowcase(Image im) { var old = Showcase; Showcase = im; Invalidate(); if (old != null && old != im) old.Dispose(); }
+        public void ShowCursors(Image selected, Image[] examples, string[] names)
+        {
+            ReleaseImages();
+            main = selected;
+            details = examples;
+            labels = names;
+            Invalidate();
+        }
 
-        protected override void OnPaintBackground(PaintEventArgs e) { }
+        static void DrawUnscaledCentered(Graphics g, Image image, Rectangle area)
+        {
+            if (image == null) return;
+            g.DrawImageUnscaled(image, area.Left + (area.Width - image.Width) / 2,
+                                area.Top + (area.Height - image.Height) / 2);
+        }
+
+        static void Surface(Graphics g, Rectangle bounds, Color top, Color bottom, Color border)
+        {
+            var edges = new RectangleF(bounds.X + 0.5f, bounds.Y + 0.5f, bounds.Width - 1, bounds.Height - 1);
+            using (var path = Gfx.Round(edges, 10))
+            using (var fill = new LinearGradientBrush(bounds, top, bottom, 35f))
+            using (var pen = new Pen(border))
+            {
+                g.FillPath(fill, path);
+                g.DrawPath(pen, path);
+            }
+        }
+
+        void DrawMain(Graphics g, Rectangle tile, bool light)
+        {
+            Color top = light ? Pal.PreviewLightStart : Pal.PreviewDarkStart;
+            Color bottom = light ? Pal.PreviewLightEnd : Pal.PreviewDarkEnd;
+            Color border = light ? Pal.PreviewLightLine : Pal.PreviewDarkLine;
+            Color text = light ? Pal.PreviewLightText : Pal.Soft;
+            Surface(g, tile, top, bottom, border);
+            Gfx.DrawText(g, light ? LightLabel : DarkLabel, Font,
+                new RectangleF(tile.X + 10, tile.Y + 8, tile.Width - 20, 20), text, StringAlignment.Near);
+            DrawUnscaledCentered(g, main, new Rectangle(tile.X, tile.Y + 24, tile.Width, tile.Height - 26));
+        }
 
         protected override void OnPaint(PaintEventArgs e)
         {
             var g = e.Graphics;
+            g.Clear(Parent != null ? Parent.BackColor : Pal.Surface);
+            if (Width < 80 || Height < 100) return;
             Gfx.Smooth(g);
-            int W = Width, H = Height;
-            using (var b = new LinearGradientBrush(new Rectangle(0, 0, W, H), Pal.Navy900, Pal.Bg, 0f))
-            {
-                var blend = new ColorBlend(3);
-                blend.Colors = new[] { Pal.Mix(Pal.Bg, Pal.Navy900, 0.95), Pal.Mix(Pal.Bg, Pal.Navy900, 0.35), Pal.Bg };
-                blend.Positions = new[] { 0f, 0.55f, 1f };
-                b.InterpolationColors = blend;
-                g.FillRectangle(b, 0, 0, W, H);
-            }
 
-            // brilho atrás do emblema (marinho) e atrás do cursor (cor escolhida)
-            Halo(g, new RectangleF(-60, -70, 300, H + 140), Pal.Alpha(Pal.Navy600, 110));
-            Halo(g, new RectangleF(W - 250, -60, 260, H + 120), Pal.Alpha(glow, 80));
+            const int gap = 8;
+            int topHeight = Height - 82;
+            int tileWidth = (Width - gap) / 2;
+            DrawMain(g, new Rectangle(0, 0, tileWidth, topHeight), false);
+            DrawMain(g, new Rectangle(tileWidth + gap, 0, Width - tileWidth - gap, topHeight), true);
 
-            // estrelas fixas (sempre as mesmas)
-            var rnd = new Random(11);
-            for (int i = 0; i < 70; i++)
+            if (details.Length == 0) return;
+            int sampleWidth = (Width - (details.Length - 1) * gap) / details.Length;
+            for (int i = 0; i < details.Length; i++)
             {
-                float x = (float)rnd.NextDouble() * W, y = (float)rnd.NextDouble() * (H - 4);
-                float s = rnd.NextDouble() < 0.12 ? 2.2f : 1.2f;
-                int a = 30 + rnd.Next(110);
-                var c = rnd.NextDouble() < 0.3 ? Pal.GoldText : Pal.Soft;
-                using (var b = new SolidBrush(Pal.Alpha(c, a))) g.FillEllipse(b, x, y, s, s);
-                if (s > 2 && rnd.NextDouble() < 0.6) Spark(g, x + 1, y + 1, 6, Pal.Alpha(c, a));
-            }
-
-            // fio de ouro embaixo, apagando nas pontas
-            using (var b = new LinearGradientBrush(new Rectangle(0, H - 1, W, 1), Color.Transparent, Color.Transparent, 0f))
-            {
-                var blend = new ColorBlend(3);
-                blend.Colors = new[] { Pal.Alpha(Pal.Gold, 0), Pal.Alpha(Pal.Gold, 170), Pal.Alpha(Pal.Gold, 0) };
-                blend.Positions = new[] { 0f, 0.35f, 1f };
-                b.InterpolationColors = blend;
-                g.FillRectangle(b, 0, H - 1, W, 1);
-            }
-
-            int ex = 26, es = 88;
-            if (Emblem != null) g.DrawImage(Emblem, ex, (H - es) / 2, es, es);
-
-            float tx = ex + es + 20;
-            float ty = (H - 96) / 2f;
-            if (TitleFont != null && Title != null)
-            {
-                TextRenderer.DrawText(g, Title, TitleFont, new Point((int)tx - 3, (int)ty), Pal.Text, TextFormatFlags.NoPadding);
-                ty += TitleFont.Height + 2;
-            }
-            if (SubFont != null && Subtitle != null)
-            {
-                var flags = TextFormatFlags.WordBreak | TextFormatFlags.NoPadding;
-                var box = new Size(W - (int)tx - 170, SubFont.Height * 3);
-                int sh = TextRenderer.MeasureText(g, Subtitle, SubFont, box, flags).Height;
-                TextRenderer.DrawText(g, Subtitle, SubFont, new Rectangle((int)tx, (int)ty, box.Width, sh), Pal.Soft, flags);
-                ty += sh + 8;
-            }
-            if (NoteFont != null && Note != null)
-                TextRenderer.DrawText(g, Note, NoteFont, new Point((int)tx, (int)ty), Pal.GoldText, TextFormatFlags.NoPadding);
-
-            if (Showcase != null)
-            {
-                int s = Math.Min(Showcase.Width, H - 24);
-                g.DrawImage(Showcase, W - s - 46, (H - s) / 2, s, s);
+                int x = i * (sampleWidth + gap);
+                int width = i == details.Length - 1 ? Width - x : sampleWidth;
+                Rectangle icon = new Rectangle(x, topHeight + 12, width, 48);
+                Surface(g, icon, Pal.Surface2, Pal.Surface2, Pal.Line);
+                DrawUnscaledCentered(g, details[i], icon);
+                Gfx.DrawText(g, labels[i], Font, new RectangleF(x, icon.Bottom + 3, width, 19), Pal.Mute, StringAlignment.Center);
             }
         }
 
-        static void Halo(Graphics g, RectangleF r, Color c)
+        void ReleaseImages()
         {
-            using (var path = new GraphicsPath())
-            {
-                path.AddEllipse(r);
-                using (var b = new PathGradientBrush(path))
-                {
-                    b.CenterColor = c;
-                    b.SurroundColors = new[] { Pal.Alpha(c, 0) };
-                    g.FillPath(b, path);
-                }
-            }
+            if (main != null) { main.Dispose(); main = null; }
+            foreach (Image detail in details) if (detail != null) detail.Dispose();
         }
 
-        // estrela de quatro pontas, como as do anel da logo
-        static void Spark(Graphics g, float x, float y, float r, Color c)
+        protected override void Dispose(bool disposing)
         {
-            using (var p = new GraphicsPath())
-            {
-                float k = r * 0.22f;
-                p.AddPolygon(new[] {
-                    new PointF(x, y - r), new PointF(x + k, y - k), new PointF(x + r, y), new PointF(x + k, y + k),
-                    new PointF(x, y + r), new PointF(x - k, y + k), new PointF(x - r, y), new PointF(x - k, y - k) });
-                using (var b = new SolidBrush(c)) g.FillPath(b, p);
-            }
+            if (disposing) { ReleaseImages(); details = new Image[0]; }
+            base.Dispose(disposing);
         }
     }
 }

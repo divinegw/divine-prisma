@@ -1,0 +1,212 @@
+{
+  "seta/gw2-seta-mare-32.png": {
+    "size": 32,
+    "hotspot": [
+      2,
+      2
+    ]
+  },
+  "seta/gw2-seta-mare-48.png": {
+    "size": 48,
+    "hotspot": [
+      3,
+      3
+    ]
+  },
+  "seta/gw2-seta-mare-64.png": {
+    "size": 64,
+    "hotspot": [
+      4,
+      4
+    ]
+  },
+  "seta/gw2-seta-mare-96.png": {
+    "size": 96,
+    "hotspot": [
+      6,
+      6
+    ]
+  },
+  "seta/gw2-seta-mare-128.png": {
+    "size": 128,
+    "hotspot": [
+      8,
+      8
+    ]
+  },
+  "seta/gw2-seta-mare-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "seta/gw2-seta-mare-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      7,
+      7
+    ]
+  },
+  "seta/gw2-seta-mare-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      10,
+      9
+    ]
+  },
+  "seta/gw2-seta-mare-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      14,
+      14
+    ]
+  },
+  "seta/gw2-seta-mare-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      19,
+      19
+    ]
+  },
+  "martelo/gw2-martelo-mare-32.png": {
+    "size": 32,
+    "hotspot": [
+      2,
+      2
+    ]
+  },
+  "martelo/gw2-martelo-mare-48.png": {
+    "size": 48,
+    "hotspot": [
+      3,
+      3
+    ]
+  },
+  "martelo/gw2-martelo-mare-64.png": {
+    "size": 64,
+    "hotspot": [
+      4,
+      4
+    ]
+  },
+  "martelo/gw2-martelo-mare-96.png": {
+    "size": 96,
+    "hotspot": [
+      6,
+      7
+    ]
+  },
+  "martelo/gw2-martelo-mare-128.png": {
+    "size": 128,
+    "hotspot": [
+      8,
+      9
+    ]
+  },
+  "martelo/gw2-martelo-mare-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "martelo/gw2-martelo-mare-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      7,
+      8
+    ]
+  },
+  "martelo/gw2-martelo-mare-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      10,
+      10
+    ]
+  },
+  "martelo/gw2-martelo-mare-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      15,
+      15
+    ]
+  },
+  "martelo/gw2-martelo-mare-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      20,
+      20
+    ]
+  },
+  "reviver/gw2-reviver-mare-32.png": {
+    "size": 32,
+    "hotspot": [
+      16,
+      17
+    ]
+  },
+  "reviver/gw2-reviver-mare-48.png": {
+    "size": 48,
+    "hotspot": [
+      24,
+      25
+    ]
+  },
+  "reviver/gw2-reviver-mare-64.png": {
+    "size": 64,
+    "hotspot": [
+      32,
+      34
+    ]
+  },
+  "reviver/gw2-reviver-mare-96.png": {
+    "size": 96,
+    "hotspot": [
+      48,
+      50
+    ]
+  },
+  "reviver/gw2-reviver-mare-128.png": {
+    "size": 128,
+    "hotspot": [
+      64,
+      67
+    ]
+  },
+  "reviver/gw2-reviver-mare-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      16,
+      17
+    ]
+  },
+  "reviver/gw2-reviver-mare-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      24,
+      25
+    ]
+  },
+  "reviver/gw2-reviver-mare-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      32,
+      33
+    ]
+  },
+  "reviver/gw2-reviver-mare-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      48,
+      50
+    ]
+  },
+  "reviver/gw2-reviver-mare-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      64,
+      66
+    ]
+  }
+}

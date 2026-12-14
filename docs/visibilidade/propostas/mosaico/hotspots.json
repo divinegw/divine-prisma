@@ -1,0 +1,72 @@
+{
+  "seta/gw2-seta-verde-32.png": {
+    "size": 32,
+    "hotspot": [
+      2,
+      2
+    ]
+  },
+  "seta/gw2-seta-verde-48.png": {
+    "size": 48,
+    "hotspot": [
+      3,
+      3
+    ]
+  },
+  "seta/gw2-seta-verde-64.png": {
+    "size": 64,
+    "hotspot": [
+      3,
+      3
+    ]
+  },
+  "seta/gw2-seta-verde-96.png": {
+    "size": 96,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "seta/gw2-seta-verde-128.png": {
+    "size": 128,
+    "hotspot": [
+      7,
+      7
+    ]
+  },
+  "seta/gw2-seta-verde-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "seta/gw2-seta-verde-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      7,
+      7
+    ]
+  },
+  "seta/gw2-seta-verde-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      9,
+      9
+    ]
+  },
+  "seta/gw2-seta-verde-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      14,
+      14
+    ]
+  },
+  "seta/gw2-seta-verde-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      18,
+      18
+    ]
+  }
+}

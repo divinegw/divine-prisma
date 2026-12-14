@@ -1,0 +1,212 @@
+{
+  "seta/gw2-seta-reliquia-ancestral-32.png": {
+    "size": 32,
+    "hotspot": [
+      2,
+      2
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-48.png": {
+    "size": 48,
+    "hotspot": [
+      3,
+      3
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-64.png": {
+    "size": 64,
+    "hotspot": [
+      3,
+      3
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-96.png": {
+    "size": 96,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-128.png": {
+    "size": 128,
+    "hotspot": [
+      7,
+      7
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      7,
+      7
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      9,
+      9
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      14,
+      14
+    ]
+  },
+  "seta/gw2-seta-reliquia-ancestral-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      18,
+      18
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-32.png": {
+    "size": 32,
+    "hotspot": [
+      2,
+      3
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-48.png": {
+    "size": 48,
+    "hotspot": [
+      3,
+      4
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-64.png": {
+    "size": 64,
+    "hotspot": [
+      4,
+      5
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-96.png": {
+    "size": 96,
+    "hotspot": [
+      6,
+      8
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-128.png": {
+    "size": 128,
+    "hotspot": [
+      9,
+      10
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      5,
+      5
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      7,
+      8
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      10,
+      11
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      15,
+      16
+    ]
+  },
+  "martelo/gw2-martelo-reliquia-ancestral-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      20,
+      21
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-32.png": {
+    "size": 32,
+    "hotspot": [
+      16,
+      14
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-48.png": {
+    "size": 48,
+    "hotspot": [
+      24,
+      21
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-64.png": {
+    "size": 64,
+    "hotspot": [
+      32,
+      28
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-96.png": {
+    "size": 96,
+    "hotspot": [
+      48,
+      42
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-128.png": {
+    "size": 128,
+    "hotspot": [
+      64,
+      57
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-brilho-32.png": {
+    "size": 32,
+    "hotspot": [
+      16,
+      15
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-brilho-48.png": {
+    "size": 48,
+    "hotspot": [
+      24,
+      22
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-brilho-64.png": {
+    "size": 64,
+    "hotspot": [
+      32,
+      29
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-brilho-96.png": {
+    "size": 96,
+    "hotspot": [
+      48,
+      44
+    ]
+  },
+  "reviver/gw2-reviver-reliquia-ancestral-brilho-128.png": {
+    "size": 128,
+    "hotspot": [
+      64,
+      58
+    ]
+  }
+}

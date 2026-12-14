@@ -9,6 +9,16 @@ uso: python gw2_cursors.py <pasta_saida> [--sheet previa.png] [--only tipo1,tipo
 import json, math, os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
+try:
+    from scipy.ndimage import maximum_filter, minimum_filter, distance_transform_edt
+except ImportError:
+    maximum_filter = minimum_filter = distance_transform_edt = None
+
+def fast_extreme(im, size, maximum=True):
+    fn = maximum_filter if maximum else minimum_filter
+    if fn is not None:
+        return Image.fromarray(fn(np.asarray(im), size=size, mode="nearest"))
+    return im.filter(ImageFilter.MaxFilter(size) if maximum else ImageFilter.MinFilter(size))
 
 S = 1024  # tela mestre (supersampling)
 OUT = sys.argv[1]
@@ -16,20 +26,20 @@ os.makedirs(OUT, exist_ok=True)
 
 # Geometria da seta em coordenadas 0..1 (ponta no canto superior esquerdo)
 T = (0.075, 0.055)   # ponta (ponto de clique)
-R = (0.735, 0.665)   # asa direita
-N = (0.395, 0.640)   # entalhe
-B = (0.105, 0.945)   # asa de baixo
+R = (0.79, 0.64)   # asa direita
+N = (0.395, 0.595)   # entalhe
+B = (0.125, 0.93)   # asa de baixo
 M = (0.215, 0.560)   # ponto interno da faceta esquerda (dá volume)
 
 PALETTES = {
     # nome: (claro, médio, escuro, sombra)
-    "dourado": ("#FFF6D2", "#E6B65A", "#9C6A22", "#4A2F0C"),
-    "vermelho": ("#FFE1DA", "#F06A5E", "#A82E2B", "#4E1111"),
+    "dourado": ("#FFF8DB", "#FFC45E", "#B77824", "#3D210A"),
+    "vermelho": ("#FFF0E7", "#FF6657", "#B22B25", "#400B10"),
     "prata": ("#FFFFFF", "#C9D2DB", "#6F7C88", "#2B333B"),
-    "ciano": ("#E2FCFF", "#43D3EE", "#167F9C", "#0A3442"),
-    "verde": ("#F0FFDB", "#8EE45A", "#358424", "#12340D"),
-    "rosa": ("#FFE6F5", "#FF62BE", "#B21F74", "#4C0C30"),
-    "roxo": ("#F1E4FF", "#B06BFF", "#5A24B0", "#24104A"),
+    "ciano": ("#E9FFFF", "#39E1FF", "#087EAB", "#073044"),
+    "verde": ("#F4FFDA", "#A5EF45", "#438E19", "#17350A"),
+    "rosa": ("#FFF0FA", "#FF5DB5", "#BA176D", "#450A2A"),
+    "roxo": ("#F5E5FF", "#B763FC", "#6820BE", "#230943"),
 }
 SIZES = [128, 96, 64, 48, 32]
 OUTLINE = "#120C08"
@@ -169,7 +179,7 @@ def bevel_tone(m, n=22, hi=0.80, lo=0.40, strength=0.45):
     cur = to_img(m)
     acc = m.copy()
     for _ in range(n):
-        cur = cur.filter(ImageFilter.MinFilter(3))
+        cur = fast_extreme(cur, 3, False)
         acc += to_arr(cur)
     h = to_arr(to_img(acc / (n + 1)).filter(ImageFilter.GaussianBlur(1.5)))
     gy, gx = np.gradient(h)
@@ -368,6 +378,10 @@ def hand_parts(kind, s=1.0, dx=0.0, dy=0.0):
     # dedão e indicador estendido: variantes em teste (--hand-var)
     tv = THUMB_VARIANTS[HAND_VAR_FINAL[kind] if HAND_VAR == "final" else HAND_VAR]
     thumb, thumb_r = tv["thumb"], tv["thumb_r"]
+    if kind == "fechada":
+        # Thumb wraps along the side, below the knuckles.
+        thumb = [(0.365, 0.65), (0.290, 0.70), (0.365, 0.765), (0.485, 0.755)]
+        thumb_r = (.075, .052)
     if kind == "apontar" and tv.get("index"):
         fingers = fingers[:3] + [tv["index"]]
 
@@ -478,7 +492,9 @@ def hand_parts(kind, s=1.0, dx=0.0, dy=0.0):
 
     def cuff_parts():
         if st == "A":
-            return [dome(CUFF, base=0.45, amp=0.25, rimk=13)]
+            return [dome(CUFF, base=0.48, amp=0.30, rimk=13),
+                    dome([(0.53,0.785),(0.605,0.85),(0.53,0.915),(0.455,0.85)],
+                         base=0.85, amp=0.24, rimk=9)]
         if st == "B":
             body = bevel_part(lambda cv: cv.poly([f(p) for p in [(0.36, 0.79), (0.70, 0.79), (0.77, 0.96), (0.30, 0.96)]]),
                               n=22, rimk=13, hi=0.78, lo=0.30, strength=0.6)
@@ -497,8 +513,11 @@ def hand_parts(kind, s=1.0, dx=0.0, dy=0.0):
     parts = []
     for fg in fingers:
         parts += finger(*fg)
-    parts += finger(thumb, *thumb_r)
+    if kind != "fechada":
+        parts += finger(thumb, *thumb_r)
     parts += palm_parts()
+    if kind == "fechada":
+        parts += finger(thumb, *thumb_r)
     parts += top_parts()
     parts += cuff_parts()
     return parts
@@ -510,24 +529,13 @@ def t_seta():
     return [arrow_part()]
 
 
-def t_seta_dupla():
-    """Seta com um 'eco' atrás: a de trás só aparece como uma lâmina em V
-    (topo e lado esquerdo), um pouco mais escura, como uma camada de fundo."""
-    back = arrow_part(0.80, (0.05, 0.04))
-    back["tone"] = back["tone"] * 0.78
-    back["spec"] = back["spec"] * 0.5
-    # deslocamento mais para baixo que para a direita: assim a lâmina aparece
-    # nas duas bordas (topo e esquerda), formando o V
-    front = arrow_part(0.76, (0.135, 0.215))
-    front["rimk"] = 27  # vão escuro largo entre as duas camadas
-    return [back, front]
-
-
 def t_fala():
     def draw(cv):
         cv.ellipse((0.565, 0.52), 0.37, 0.295)
         cv.poly([(0.40, 0.74), (0.57, 0.79), (0.35, 0.955)])
-    return [bevel_part(draw, n=26)]
+    dots = bevel_part(lambda cv: [cv.circle((x, 0.52), 0.044) for x in (0.40,0.565,0.73)],
+                       pal="prata", n=9, rimk=9)
+    return [bevel_part(draw, n=26), dots]
 
 
 def t_engrenagem():
@@ -585,18 +593,16 @@ def t_girar():
     return cycle_parts((0.57, 0.57), 0.29, 0.09)
 
 def t_alvo():
-    c = (0.56, 0.56)
-
+    c = (0.5, 0.5)
     def draw(cv):
-        cv.ring(c, 0.30, 0.07)
-        cv.rect(c[0], c[1], 0.68, 0.065)
-        cv.rect(c[0], c[1], 0.065, 0.68)
-        for dxy in ((0.34, 0), (-0.34, 0), (0, 0.34), (0, -0.34)):
-            cv.circle((c[0] + dxy[0], c[1] + dxy[1]), 0.045)
-    return [bevel_part(draw, n=14)]
+        cv.ring(c, 0.29, 0.065)
+        for i in range(4):
+            cv.poly(rot([(0.5, 0.04),(0.565, 0.275),(0.53, 0.30),
+                         (0.53, 0.44),(0.47, 0.44),(0.47, 0.30),(0.435,0.275)], i*90,c))
+    return [bevel_part(draw, n=18), bevel_part(lambda cv: cv.circle(c, 0.042), n=8)]
 
 
-REVIVE_VAR = sys.argv[sys.argv.index("--revive-var") + 1] if "--revive-var" in sys.argv else "4"  # escolhido em 13/11: gota no berço
+REVIVE_VAR = sys.argv[sys.argv.index("--revive-var") + 1] if "--revive-var" in sys.argv else "7"  # V2: cristal lapidado e asas
 
 # berço alto em V: chifres finos que sobem, fundo que escorre em pingos
 CRADLE = [(0.335, 0.13), (0.300, 0.32), (0.330, 0.50), (0.400, 0.64), (0.430, 0.80), (0.470, 0.74),
@@ -608,6 +614,19 @@ CRADLE = [(0.335, 0.13), (0.300, 0.32), (0.330, 0.50), (0.400, 0.64), (0.430, 0.
 def t_reviver():
     """Reviver aliado (ícone do jogo: emblema prateado com dois chifres,
     uma esfera no centro e o fundo escorrendo em pingos)."""
+    if REVIVE_VAR == "7":
+        def wings(cv):
+            for side in (-1,1):
+                f=lambda x,y:(0.56+side*x,y)
+                cv.horn(f(.105,.76),f(.30,.66),f(.39,.37),f(.31,.12),.13)
+                cv.horn(f(.14,.67),f(.22,.55),f(.21,.36),f(.16,.18),.085)
+                cv.poly([f(.055,.78),f(.20,.65),f(.145,.83),f(.075,.91)])
+        def jewel(cv):
+            cv.poly([(0.56,.15),(.68,.45),(.56,.65),(.44,.45)])
+        def pendant(cv):
+            cv.poly([(.56,.69),(.66,.83),(.56,.97),(.46,.83)])
+        return [bevel_part(wings,n=18),bevel_part(jewel,n=20,hi=.98,lo=.30),
+                bevel_part(pendant,n=14,hi=.93,lo=.35)]
     if REVIVE_VAR in ("4", "5", "6"):
         # direção nova (curvas): berço redondo + chifres curvos + pingos lisos
         mx = 0.56
@@ -702,26 +721,18 @@ def t_mira():
             cv.poly(rot([(c[0] - 0.032, c[1] - 0.18), (c[0] + 0.032, c[1] - 0.18),
                          (c[0] + 0.032, c[1] - 0.42), (c[0] - 0.032, c[1] - 0.42)], i * 90, c))
             x, y = rot([(c[0], c[1] - 0.42)], i * 90, c)[0]
-            cv.circle((x, y), 0.042)
+            cv.poly(rot([(0.5,0.035),(0.565,0.17),(0.5,0.215),(0.435,0.17)], i*90, c))
     return [bevel_part(draw, n=14), bevel_part(lambda cv: cv.circle(c, 0.045), n=8)]
 
 
 def t_alvo_area():
-    c = (0.5, 0.5)
-
+    c = (0.5,0.5)
     def draw(cv):
-        cv.ring(c, 0.40, 0.04)
-        cv.ring(c, 0.33, 0.03)
-        o = 0.36
-        cv.poly([(c[0], c[1] - o), (c[0] + o, c[1]), (c[0], c[1] + o), (c[0] - o, c[1])])
-        i = o - 0.065
-        cv.poly([(c[0], c[1] - i), (c[0] + i, c[1]), (c[0], c[1] + i), (c[0] - i, c[1])], 0)
-        for k in range(4):
-            cv.poly(rot([(c[0] - 0.05, c[1] - 0.38), (c[0] + 0.05, c[1] - 0.38), (c[0], c[1] - 0.47)], k * 90, c))
-        for k in range(8):
-            x, y = rot([(c[0], c[1] - 0.365)], k * 45 + 22.5, c)[0]
-            cv.circle((x, y), 0.022)
-    return [bevel_part(draw, n=12)]
+        cv.ring(c,0.35,0.062)
+        for a in range(4):
+            cv.poly(rot([(0.5,0.065),(0.57,0.15),(0.5,0.235),(0.43,0.15)],a*90,c))
+            cv.poly(rot([(0.5,0.115),(0.53,0.15),(0.5,0.185),(0.47,0.15)],a*90,c),0)
+    return [bevel_part(draw,n=15)]
 
 
 def t_mao_aberta():
@@ -738,7 +749,7 @@ def t_mao_apontar():
 
 def t_mao_ajuste():
     # mão maior (protagonista) e seta ↕ mais fina, encostada à direita
-    return hand_parts("apontar", s=0.92, dx=-0.04, dy=0.05) + [
+    return hand_parts("aberta", s=0.87, dx=-0.055, dy=0.055) + [
         bevel_part(double_arrow_draw((0.875, 0.55), 0.62, 90, shaft=0.058, hw=0.085, hl=0.12), n=12)]
 
 
@@ -753,20 +764,19 @@ def t_craft(pal):
 TYPES = {
     # nome: (partes, ponto de clique em 0..1, deslocamento do brilho)
     "seta": (t_seta, T, (0.10, 0.09)),
-    "seta-dupla": (t_seta_dupla, (0.06, 0.05), (0.12, 0.12)),
     "fala": (t_fala, "canto", (0.12, 0.12)),
     "engrenagem": (t_engrenagem, "canto", (0.12, 0.12)),
     "lupa": (t_lupa, "canto", (0.12, 0.12)),
     "martelo": (t_martelo, "canto-fixo", (0.12, 0.12)),
     "girar": (t_girar, "canto", (0.12, 0.12)),
-    "alvo": (t_alvo, "canto", (0.12, 0.12)),
+    "alvo": (t_alvo, (0.5,0.5), (0.15, 0.15)),
     "reviver": (t_reviver, "canto", (0.12, 0.12)),
     "mira": (t_mira, (0.5, 0.5), (0.15, 0.15)),
     "alvo-area": (t_alvo_area, (0.5, 0.5), (0.15, 0.15)),
     "mao-aberta": (t_mao_aberta, (0.45, 0.30), (0.15, 0.15)),
     "mao-fechada": (t_mao_fechada, (0.50, 0.50), (0.15, 0.15)),
     "mao-apontar": (t_mao_apontar, (0.339, 0.16), (0.15, 0.15)),   # ponta do indicador (dedão colado)
-    "mao-ajuste": (t_mao_ajuste, (0.272, 0.197), (0.15, 0.15)),
+    "mao-ajuste": (t_mao_ajuste, (0.34, 0.31), (0.15, 0.15)),
     "redim-h": (t_redim(0), (0.5, 0.5), (0.15, 0.15)),
     "redim-v": (t_redim(90), (0.5, 0.5), (0.15, 0.15)),
     "redim-diag1": (t_redim(45), (0.5, 0.5), (0.15, 0.15)),
@@ -827,7 +837,7 @@ def halo(outline):
       ficam vazadas, sem branco dentro."""
     sil = outline > 0.5
     design = holes_mask(sil)
-    d = edt_near(sil)
+    d = distance_transform_edt(~sil) if distance_transform_edt is not None else edt_near(sil)
     band = np.clip(HALO_R - d + 0.5, 0, 1)
     fade = np.clip(1 - (d - HALO_R) / HALO_FADE, 0, 1) ** 2 * 0.35
     g = np.maximum(band * 0.97, fade)
@@ -881,9 +891,9 @@ def build(fn, glow, corner=False, fit=True):
     union = np.zeros((S, S), np.float32)
     for p in parts:
         union = np.maximum(union, p["mask"])
-    outline = to_arr(to_img(union).filter(ImageFilter.MaxFilter(41)))
+    outline = to_arr(fast_extreme(to_img(union), 41))
     ga = halo(outline) if glow else None
-    rims = [None] + [to_arr(to_img(p["mask"]).filter(ImageFilter.MaxFilter(p["rimk"]))) for p in parts[1:]]
+    rims = [None] + [to_arr(fast_extreme(to_img(p["mask"]), p["rimk"])) for p in parts[1:]]
     return parts, outline, ga, rims
 
 
@@ -968,7 +978,7 @@ hp = os.path.join(OUT, "hotspots.json")
 if only and os.path.exists(hp):
     old = json.load(open(hp, encoding="utf-8"))
     old.update(manifest)
-    manifest = old
+    manifest = {k:v for k,v in old.items() if k.split("/")[0] in TYPES}
 with open(hp, "w", encoding="utf-8") as f:
     json.dump(manifest, f, ensure_ascii=False, indent=1)
 
@@ -977,7 +987,7 @@ if "--sheet" in sys.argv:
     tags = [c for c in PALETTES] + [c + "-brilho" for c in PALETTES]
     cell = 76
     W, H = 150 + cell * len(tags), cell * len(sheet) + 10
-    bg = Image.new("RGBA", (W, H), (58, 74, 90, 255))
+    bg = Image.new("RGBA", (W, H), (22, 32, 44, 255))
     d = ImageDraw.Draw(bg)
     for r, (tname, imgs) in enumerate(sheet.items()):
         y = 5 + r * cell

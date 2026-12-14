@@ -1,4 +1,4 @@
-# Divine Prisma: funções usadas pela janela (janela.ps1) e pelos scripts de linha de comando.
+﻿# Divine Prisma: funções usadas pela janela (janela.ps1) e pelos scripts de linha de comando.
 # Shared helpers for janela.ps1 / instalar.ps1 / desinstalar.ps1.
 #
 # O que este código faz / what this code does:
@@ -9,19 +9,26 @@
 #     em qualquer PC, esteja o jogo onde estiver
 #   - lê e grava SÓ addons\CustomCursors\settings.json, sempre com backup antes
 #     (se o arquivo ainda não existe, cria um novo)
-#   - copia/remove SÓ a pasta addons\CustomCursors\cursors\divine-prisma
-#     (e a antiga, gw2-facetado, que o pack usava antes de mudar de nome)
+#   - copia as edições da Divine Prisma para addons\CustomCursors\cursors
 # Nada é baixado, nada é enviado, nada roda como administrador.
 
 $ErrorActionPreference = 'Stop'
-$PT = (Get-Culture).Name -like 'pt*'
-$PACK_NOME = 'divine-prisma'
-$PACK_REL = "addons/CustomCursors/cursors/$PACK_NOME"
-# nome antigo do pack: o instalador migra e o desinstalador também limpa
-# old pack name: the installer migrates it and the uninstaller cleans it up too
-$PACK_REL_ANTIGO = 'addons/CustomCursors/cursors/gw2-facetado'
+$script:PortugueseUI = (Get-Culture).Name -like 'pt*'
 $KIT_DIR = Split-Path $PSScriptRoot -Parent
-$PACK_SRC = Join-Path $KIT_DIR $PACK_NOME
+$PACK_NAMES = [ordered]@{
+    'classico' = 'divine-prisma'
+    'magia-espectral' = 'divine-prisma-magia-espectral'
+    'bronze-esmaltado' = 'divine-prisma-bronze-esmaltado'
+    'orquidea' = 'divine-prisma-orquidea'
+    'celestial' = 'divine-prisma-celestial'
+    'eclipse-celestial' = 'divine-prisma-eclipse-celestial'
+    'lotus-ancestral' = 'divine-prisma-lotus-ancestral'
+}
+$EDICOES = @($PACK_NAMES.Keys | Where-Object { Test-Path -LiteralPath (Join-Path $KIT_DIR ($PACK_NAMES[$_] + '/hotspots.json')) })
+$EDICAO_PADRAO = if ($EDICOES.Count) { $EDICOES[0] } else { 'classico' }
+$PACK_REL_ANTIGO = 'addons/CustomCursors/cursors/gw2-facetado'
+$PACK_RELS = @(foreach ($edicao in $EDICOES) { "addons/CustomCursors/cursors/$($PACK_NAMES[$edicao])" })
+if ('classico' -in $EDICOES) { $PACK_RELS += $PACK_REL_ANTIGO }
 $CORES = @('roxo', 'ciano', 'dourado', 'prata', 'rosa', 'verde', 'vermelho')
 $TAMANHOS = @(32, 48, 64, 96, 128)
 # Sem halo (contraste Desligado) o desenho ocupa o quadro todo; com halo (Baixo/Alto)
@@ -34,7 +41,7 @@ $ESCALA_SEM_HALO = 0.8
 # Output: the window swaps $script:Saida for one that writes into its log box.
 $script:Saida = { param($texto, $cor) Write-Host $texto -ForegroundColor $cor }
 
-function T([string]$pt, [string]$en) { if ($PT) { $pt } else { $en } }
+function T([string]$pt, [string]$en) { if ($script:PortugueseUI) { $pt } else { $en } }
 
 function Say([string]$pt, [string]$en, [string]$cor = 'Gray') {
     & $script:Saida (T $pt $en) $cor
@@ -44,6 +51,13 @@ function Say([string]$pt, [string]$en, [string]$cor = 'Gray') {
 # Error that stops the operation; the caller decides to exit (command line) or show it (window).
 function Stop-Kit([string]$pt, [string]$en) {
     throw [System.InvalidOperationException]::new((T $pt $en))
+}
+
+function Get-PackSource([string]$Edicao) {
+    if ($Edicao -notin $EDICOES) {
+        Stop-Kit "Edição indisponível: $Edicao. Extraia o ZIP inteiro." "Edition unavailable: $Edicao. Extract the full ZIP."
+    }
+    return (Join-Path $KIT_DIR $PACK_NAMES[$Edicao])
 }
 
 function Test-GameDir([string]$d) {
@@ -139,12 +153,12 @@ function Test-CustomCursors([string]$addons) {
 
 function Get-GameStatus([string]$game) {
     $addons = Join-Path $game 'addons'
+    $pastas = @($PACK_RELS | Where-Object { Test-Path -LiteralPath (Join-Path $game ($_ -replace '/', '\')) })
     [pscustomobject]@{
         Nexus         = (Test-Path -LiteralPath (Join-Path $addons 'Nexus')) -or (Test-Path -LiteralPath (Join-Path $game 'd3d11.dll'))
         CustomCursors = Test-CustomCursors $addons
         Settings      = Test-Path -LiteralPath (Join-Path $addons 'CustomCursors\settings.json')
-        Pack          = (Test-Path -LiteralPath (Join-Path $game ($PACK_REL -replace '/', '\'))) -or
-                        (Test-Path -LiteralPath (Join-Path $game ($PACK_REL_ANTIGO -replace '/', '\')))
+        Pack          = $pastas.Count -gt 0
     }
 }
 
@@ -168,24 +182,35 @@ function New-Settings {
 }
 
 function Read-Settings([string]$p) {
-    try { return (Get-Content -LiteralPath $p -Raw -Encoding UTF8 | ConvertFrom-Json) }
+    try {
+        $cfg = Get-Content -LiteralPath $p -Raw -Encoding UTF8 | ConvertFrom-Json
+        if ($cfg -isnot [pscustomobject] -or -not $cfg.PSObject.Properties['cursors'] -or $cfg.cursors -isnot [array]) {
+            throw (T 'Configuração inválida. Confira a lista de cursores ou recupere um backup.' 'Invalid settings. Check the cursor list or restore a backup.')
+        }
+        return $cfg
+    }
     catch { Stop-Kit "O settings.json não pôde ser lido: $($_.Exception.Message)" "settings.json could not be read: $($_.Exception.Message)" }
 }
 
 function Backup-Settings([string]$p) {
-    $b = "$p.backup-$PACK_NOME-" + (Get-Date -Format 'yyyyMMdd-HHmmss')
-    Copy-Item -LiteralPath $p -Destination $b
+    $b = "$p.backup-divine-prisma-" + (Get-Date -Format 'yyyyMMdd-HHmmss-fff')
+    [IO.File]::Copy($p, $b)
     return $b
 }
 
 function Write-Settings($cfg, [string]$p, [string]$backup) {
-    $json = $cfg | ConvertTo-Json -Depth 10
-    $null = New-Item -ItemType Directory -Force -Path (Split-Path $p -Parent)
-    [IO.File]::WriteAllText($p, $json, (New-Object System.Text.UTF8Encoding $false))  # UTF-8 sem BOM
-    try { $null = Get-Content -LiteralPath $p -Raw -Encoding UTF8 | ConvertFrom-Json }
-    catch {
-        if ($backup) { Copy-Item -LiteralPath $backup -Destination $p -Force }
-        Stop-Kit 'Falha ao gravar o settings.json; o backup foi restaurado.' 'Writing settings.json failed; the backup was restored.'
+    # Valide no mesmo volume antes de substituir o arquivo usado pelo addon.
+    $dir = Split-Path $p -Parent
+    $null = [IO.Directory]::CreateDirectory($dir)
+    $tmp = Join-Path $dir ([IO.Path]::GetRandomFileName())
+    try {
+        $json = $cfg | ConvertTo-Json -Depth 100
+        [IO.File]::WriteAllText($tmp, $json, (New-Object System.Text.UTF8Encoding $false))
+        $null = Read-Settings $tmp
+        if ($backup) { [IO.File]::Replace($tmp, $p, [NullString]::Value) }
+        else { [IO.File]::Move($tmp, $p) }
+    } finally {
+        if ([IO.File]::Exists($tmp)) { [IO.File]::Delete($tmp) }
     }
 }
 
@@ -199,19 +224,28 @@ function Set-CursorEntry($entry, [int]$fmt, [string]$path, [int]$size, [int]$hx,
 
 # Lista do que vai para o settings.json / list of what goes into settings.json
 #   $Cor          uma de $CORES
-#   $Tamanho      tamanho do cursor COM halo (contraste Baixo/Alto); sem halo usa 80% disso
+#   $Contorno     normal/branco fixa a variante nos IDs conhecidos; jogo preserva o modo automático da CLI
 #   $AliadoVerde  seta de aliado (NPC amigo) verde em vez da cor escolhida
-function Get-InstallPlan([string]$Cor, [int]$Tamanho, [bool]$AliadoVerde) {
-    $hot = Get-Content -LiteralPath (Join-Path $PACK_SRC 'hotspots.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+function Get-InstallPlan([string]$Cor, [int]$Tamanho, [bool]$AliadoVerde, [string]$Edicao = $EDICAO_PADRAO,
+                         [ValidateSet('jogo', 'normal', 'branco')][string]$Contorno = 'jogo') {
+    if ($Cor -notin $CORES) { Stop-Kit "Cor indisponível neste pacote: $Cor" "Colour unavailable in this pack: $Cor" }
+    $source = Get-PackSource $Edicao
+    $hot = Get-Content -LiteralPath (Join-Path $source 'hotspots.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     $mapa = (Get-Content -LiteralPath (Join-Path $PSScriptRoot 'mapa.json') -Raw -Encoding UTF8 | ConvertFrom-Json).cursores
     $aliado = if ($AliadoVerde) { 'verde' } else { $Cor }
     foreach ($m in $mapa) {
         $variante = $m.variante -replace '^cor', $Cor -replace '^aliado', $aliado
+        if ($Contorno -ne 'jogo') {
+            $variante = $variante -replace '-brilho$', ''
+            if ($Contorno -eq 'branco') { $variante += '-brilho' }
+        }
         $rel = "$($m.tipo)/gw2-$($m.tipo)-$variante-$Tamanho.png"
         $h = $hot.$rel
-        if (-not $h) { Stop-Kit "Arquivo faltando no kit: $rel" "File missing from kit: $rel" }
+        if (-not $h -or -not (Test-Path -LiteralPath (Join-Path $source $rel))) {
+            Stop-Kit "Arquivo faltando no kit: $rel" "File missing from kit: $rel"
+        }
         $lado = $Tamanho
-        if ($m.modo -eq 'desligado') { $lado = [int][math]::Round($Tamanho * $ESCALA_SEM_HALO) }
+        if ($Contorno -eq 'jogo' -and $m.modo -eq 'desligado') { $lado = [int][math]::Round($Tamanho * $ESCALA_SEM_HALO) }
         # o addon redimensiona o PNG mas não o ponto de clique: escala aqui
         # the addon resizes the PNG but not the hotspot: scale it here
         $k = $lado / $Tamanho
@@ -222,10 +256,11 @@ function Get-InstallPlan([string]$Cor, [int]$Tamanho, [bool]$AliadoVerde) {
     }
 }
 
-function Install-Pack([string]$game, [string]$Cor, [int]$Tamanho, [bool]$AliadoVerde, [bool]$Forcar = $false) {
-    if (-not (Test-Path -LiteralPath (Join-Path $PACK_SRC 'hotspots.json'))) {
-        Stop-Kit "A pasta _arquivos\$PACK_NOME está faltando. Extraia o ZIP inteiro antes de instalar." "The _arquivos\$PACK_NOME folder is missing. Extract the whole ZIP before installing."
-    }
+function Install-Pack([string]$game, [string]$Cor, [int]$Tamanho, [bool]$AliadoVerde, [bool]$Forcar = $false,
+                      [string]$Edicao = $EDICAO_PADRAO, [ValidateSet('jogo', 'normal', 'branco')][string]$Contorno = 'jogo') {
+    $source = Get-PackSource $Edicao
+    $packName = $PACK_NAMES[$Edicao]
+    $packRel = "addons/CustomCursors/cursors/$packName"
     if (-not (Test-GameDir $game)) { Stop-Kit "Não achei Gw2-64.exe em: $game" "Gw2-64.exe not found in: $game" }
     Assert-GameClosed
     $st = Get-GameStatus $game
@@ -236,7 +271,7 @@ function Install-Pack([string]$game, [string]$Cor, [int]$Tamanho, [bool]$AliadoV
                   "1) Install Nexus (raidcore.gg/Nexus).`n2) Start the game, press Ctrl+O, go to Addons > Library and install 'Custom Cursors'.`n3) Close the game and install this pack.")
     }
     # pasta do jogo protegida (ex.: Program Files sem permissão) / protected game folder
-    $teste = Join-Path $game "addons\.$PACK_NOME-teste"
+    $teste = Join-Path $game ("addons\" + [IO.Path]::GetRandomFileName())
     try {
         $null = New-Item -ItemType Directory -Force -Path (Split-Path $teste -Parent)
         [IO.File]::WriteAllText($teste, 'x'); Remove-Item -LiteralPath $teste -Force
@@ -247,7 +282,7 @@ function Install-Pack([string]$game, [string]$Cor, [int]$Tamanho, [bool]$AliadoV
                   "Close this window, right-click Instalar.bat and choose 'Run as administrator'. Nothing was changed.")
     }
 
-    $plano = @(Get-InstallPlan $Cor $Tamanho $AliadoVerde)
+    $plano = @(Get-InstallPlan $Cor $Tamanho $AliadoVerde $Edicao $Contorno)
     $settings = Get-SettingsPath $game
     $backup = $null
     if ($st.Settings) {
@@ -260,12 +295,22 @@ function Install-Pack([string]$game, [string]$Cor, [int]$Tamanho, [bool]$AliadoV
     }
 
     # copia o pacote arquivo por arquivo, por cima do que já existir
-    $dest = Join-Path $game ($PACK_REL -replace '/', '\')
+    $dest = Join-Path $game ($packRel -replace '/', '\')
     try {
-        foreach ($f in (Get-ChildItem -LiteralPath $PACK_SRC -Recurse -File)) {
-            $alvo = Join-Path $dest $f.FullName.Substring($PACK_SRC.Length).TrimStart('\')
-            $null = New-Item -ItemType Directory -Force -Path (Split-Path $alvo -Parent)
-            Copy-Item -LiteralPath $f.FullName -Destination $alvo -Force
+        $files = @([IO.Directory]::GetFiles($source, '*', [IO.SearchOption]::AllDirectories))
+        $images = @($files | Where-Object { [IO.Path]::GetFileName($_) -like 'gw2-*.png' })
+        if ($images.Count -ne 1400) {
+            Stop-Kit 'Edição incompleta. Extraia o ZIP inteiro em uma pasta nova.' 'Incomplete edition. Extract the entire ZIP to a new folder.'
+        }
+        $folders = @{}
+        foreach ($file in ($images + @((Join-Path $source 'hotspots.json'), (Join-Path $source '_previa.png')))) {
+            $alvo = Join-Path $dest $file.Substring($source.Length).TrimStart('\')
+            $folder = [IO.Path]::GetDirectoryName($alvo)
+            if (-not $folders.ContainsKey($folder)) {
+                $null = [IO.Directory]::CreateDirectory($folder)
+                $folders[$folder] = $true
+            }
+            [IO.File]::Copy($file, $alvo, $true)
         }
     } catch {
         Stop-Kit "Não consegui copiar os arquivos: $($_.Exception.Message)`nO settings.json não foi alterado." "Could not copy the files: $($_.Exception.Message)`nsettings.json was not changed."
@@ -277,37 +322,33 @@ function Install-Pack([string]$game, [string]$Cor, [int]$Tamanho, [bool]$AliadoV
     foreach ($p in $plano) {
         $e = $lista | Where-Object { [int64]$_.cursor_id -eq $p.id } | Select-Object -First 1
         if (-not $e) { $e = [pscustomobject]@{ cursor_id = $p.id }; [void]$lista.Add($e) }
-        Set-CursorEntry $e 1 "$PACK_REL/$($p.rel)" $p.lado $p.hx $p.hy
+        Set-CursorEntry $e 1 "$packRel/$($p.rel)" $p.lado $p.hx $p.hy
     }
     $cfg.cursors = @($lista | Sort-Object { [int64]$_.cursor_id })
     # nome antigo: extras escolhidos à mão no jogo passam a apontar para a pasta nova
     # old name: extras picked by hand in game now point to the new folder
     $migrados = 0
-    foreach ($secao in @('cursors', 'special_cursors')) {
-        if (-not $cfg.PSObject.Properties[$secao]) { continue }
-        foreach ($e in @($cfg.$secao)) {
-            if ($e -and "$($e.file_path)" -like "$PACK_REL_ANTIGO/*") {
-                $e.file_path = $PACK_REL + "$($e.file_path)".Substring($PACK_REL_ANTIGO.Length); $migrados++
+    if ($Edicao -eq 'classico') {
+        foreach ($secao in @('cursors', 'special_cursors')) {
+            if (-not $cfg.PSObject.Properties[$secao]) { continue }
+            foreach ($e in @($cfg.$secao)) {
+                if ($e -and "$($e.file_path)" -like "$PACK_REL_ANTIGO/*") {
+                    $rel = "$($e.file_path)".Substring($PACK_REL_ANTIGO.Length + 1)
+                    if (Test-Path -LiteralPath (Join-Path $source $rel)) { $e.file_path = "$packRel/$rel"; $migrados++ }
+                }
             }
         }
     }
     Write-Settings $cfg $settings $backup
-    $antiga = Join-Path $game ($PACK_REL_ANTIGO -replace '/', '\')
-    if (Test-Path -LiteralPath $antiga) {
-        try {
-            Remove-Item -LiteralPath $antiga -Recurse -Force
-            Say "Pasta do nome antigo (gw2-facetado) trocada pela nova ($PACK_NOME)." "Old-name folder (gw2-facetado) replaced by the new one ($PACK_NOME)." 'DarkGray'
-        } catch {
-            Say "A pasta antiga ficou (está aberta em algum programa?). Pode apagar à mão: $antiga" "The old folder is still there (open in another program?). You can delete it by hand: $antiga" 'Yellow'
-        }
-    }
     if ($migrados) { Say "$migrados cursores extras passaram para a pasta nova." "$migrados extra cursors moved to the new folder." 'DarkGray' }
 
-    $sem = ($plano | Where-Object modo -eq 'desligado' | Select-Object -First 1).lado
-    Say ("Instalado: $Cor, $Tamanho px com halo / $sem px sem halo, $($plano.Count) cursores." +
-         $(if ($AliadoVerde) { ' Seta de aliado: verde.' } else { '' })) `
-        ("Installed: $Cor, $Tamanho px with halo / $sem px without, $($plano.Count) cursors." +
-         $(if ($AliadoVerde) { ' Ally arrow: green.' } else { '' })) 'Green'
+    $aparencia = switch ($Contorno) {
+        'normal' { T 'normal' 'normal' }
+        'branco' { T 'contorno branco' 'white outline' }
+        'jogo' { T 'contraste do jogo' 'game contrast' }
+    }
+    Say "Instalado: $Edicao · $Cor · $Tamanho px · $aparencia · $($plano.Count) cursores." `
+        "Installed: $Edicao · $Cor · $Tamanho px · $aparencia · $($plano.Count) cursors." 'Green'
     return $plano
 }
 
@@ -315,14 +356,16 @@ function Uninstall-Pack([string]$game, [bool]$ApagarPasta) {
     if (-not (Test-GameDir $game)) { Stop-Kit "Não achei Gw2-64.exe em: $game" "Gw2-64.exe not found in: $game" }
     Assert-GameClosed
     $settings = Get-SettingsPath $game
-    $pastas = @($PACK_REL, $PACK_REL_ANTIGO) | ForEach-Object { Join-Path $game ($_ -replace '/', '\') }
+    $pastas = $PACK_RELS | ForEach-Object { Join-Path $game ($_ -replace '/', '\') }
     $n = 0
     if (Test-Path -LiteralPath $settings) {
         $cfg = Read-Settings $settings
         $nossos = @()
         foreach ($secao in @('cursors', 'special_cursors')) {
             if ($cfg.PSObject.Properties[$secao]) {
-                $nossos += @($cfg.$secao) | Where-Object { "$($_.file_path)" -like "$PACK_REL/*" -or "$($_.file_path)" -like "$PACK_REL_ANTIGO/*" }
+                foreach ($e in @($cfg.$secao)) {
+                    if ($e -and @($PACK_RELS | Where-Object { "$($e.file_path)" -like "$_/*" }).Count) { $nossos += $e }
+                }
             }
         }
         $n = $nossos.Count
